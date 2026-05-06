@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% if guide %}{{ guide.title }}{% else %}Study Guide{% endif %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+    <div class="page-wrapper">
+
+        {% if not guide %}
+        <div class="error-box">
+            <h2>Study guide not found.</h2>
+            <p>Run <code>python create.py</code> to generate the study guide from your training materials.</p>
+        </div>
+
+        {% else %}
+
+        <header class="doc-header">
+            <h1 class="doc-title">{{ guide.title }}</h1>
+            <p class="doc-subtitle">{{ guide.subtitle }}</p>
+            <div class="doc-divider"></div>
+        </header>
+
+        {% if guide.overview %}
+        <section class="doc-overview">
+            <h2 class="section-heading">Overview</h2>
+            <p>{{ guide.overview }}</p>
+        </section>
+        {% endif %}
+
+        {% for section in guide.sections %}
+        <section class="doc-section">
+            <h2 class="section-heading">{{ section.heading }}</h2>
+
+            {% if section.summary %}
+            <p class="section-summary">{{ section.summary }}</p>
+            {% endif %}
+
+            {% if section.keyPoints %}
+            <div class="subsection">
+                <h3 class="subsection-heading">Key Points</h3>
+                <ul class="key-points">
+                    {% for point in section.keyPoints %}
+                    <li>{{ point }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+
+            {% if section.terms %}
+            <div class="subsection">
+                <h3 class="subsection-heading">Key Terms</h3>
+                <dl class="terms-list">
+                    {% for t in section.terms %}
+                    <div class="term-entry">
+                        <dt>{{ t.term }}</dt>
+                        <dd>{{ t.definition }}</dd>
+                    </div>
+                    {% endfor %}
+                </dl>
+            </div>
+            {% endif %}
+
+            {% if section.examples %}
+            <div class="subsection">
+                <h3 class="subsection-heading">Examples</h3>
+                <ul class="examples-list">
+                    {% for example in section.examples %}
+                    <li>{{ example }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+        </section>
+        {% endfor %}
+
+        <div class="quiz-cta">
+            <p>Ready to test your knowledge?</p>
+            <a href="{{ url_for('quizSetup') }}" class="btn btn-primary">Take the Quiz</a>
+        </div>
+
+        {% endif %}
+    </div>
+</body>
+</html>

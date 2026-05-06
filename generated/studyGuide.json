@@ -1,0 +1,1128 @@
+{
+  "title": "Business Statistics: From Data to Decisions",
+  "subtitle": "Descriptive Statistics, Probability, Inference, and ANOVA",
+  "overview": "This guide leads you from descriptive statistics and probability foundations to the core tools of statistical inference used in business analytics. You will learn to classify data, summarize distributions, model uncertainty with random variables and the normal distribution (including z-scores), and design sound studies that mitigate sampling bias. Building on sampling distributions and the Central Limit Theorem, it covers point and interval estimation, confidence intervals for means and proportions, and the complete hypothesis testing workflow—test statistics, p-values, significance, interpretation, and limitations. Applied modules include one- and two-sample t procedures, matched pairs, two-proportion z tests, chi-square methods (goodness-of-fit, homogeneity, independence), and one-way ANOVA with sums of squares and multiple comparisons, with guidance on communicating results and using software or hand calculations for defensible, data-driven decisions.",
+  "sections": [
+    {
+      "heading": "Course Overview and Learning Outcomes",
+      "summary": "This course introduces statistical inference with an emphasis on business applications. Students will learn to recognize the use and misuse of statistics, summarize data, apply probability concepts, and employ statistical tools to draw inferences. The curriculum emphasizes computer-assisted analysis and the clear communication of findings to non-statistical audiences. Weekly topics progress from descriptive statistics to probability, inference, and introductory modeling.",
+      "keyPoints": [
+        "Statistics supports organizational decision-making through quantitative and qualitative analysis.",
+        "Students will learn to gather, summarize, analyze, and interpret data using software.",
+        "Clear, audience-appropriate communication of statistical results is a core course objective.",
+        "Course coverage includes descriptive statistics, probability, sampling distributions, inference for means and proportions, and linear regression."
+      ],
+      "terms": [
+        {
+          "term": "Statistics",
+          "definition": "The discipline concerned with collecting, organizing, analyzing, interpreting, and presenting data to support decision-making."
+        },
+        {
+          "term": "Descriptive Statistics",
+          "definition": "Methods for summarizing and displaying data using measures of center, variability, and graphical techniques."
+        },
+        {
+          "term": "Statistical Inference",
+          "definition": "Procedures for drawing conclusions about a population based on information from a sample."
+        },
+        {
+          "term": "Computer-Assisted Analysis",
+          "definition": "The use of statistical software to compute measures, create visualizations, and perform inferential procedures."
+        }
+      ],
+      "examples": [
+        "Using spreadsheet software to compute a sample mean and generate a bar chart for a business report."
+      ]
+    },
+    {
+      "heading": "Data Types and Descriptive Statistics",
+      "summary": "Students learn to distinguish between categorical and quantitative variables and to recognize the structure of tabular (spreadsheet) data. The section covers summarizing a single variable, visualizing distributions, and describing patterns including center, spread, skewness, modes, and outliers. Measures include the sample proportion, mean, median, standard deviation, variance, five-number summary, interquartile range, and interpretation of boxplots.",
+      "keyPoints": [
+        "Categorical variables are summarized with counts/proportions and bar charts; quantitative variables with numerical summaries and histograms/boxplots.",
+        "The median is more robust than the mean to skewness and outliers; outliers increase variability measures like the standard deviation.",
+        "The five-number summary and IQR quantify spread and support outlier identification.",
+        "Boxplots display median, quartiles, spread, and potential outliers efficiently."
+      ],
+      "terms": [
+        {
+          "term": "Categorical Variable",
+          "definition": "A variable that places individuals into groups or categories; arithmetic operations are not meaningful."
+        },
+        {
+          "term": "Quantitative Variable",
+          "definition": "A variable that takes numerical values for which arithmetic operations are meaningful."
+        },
+        {
+          "term": "Sample Proportion",
+          "definition": "The fraction of observations in a sample that fall into a specified category, computed as count in category divided by total sample size."
+        },
+        {
+          "term": "Sample Mean",
+          "definition": "The arithmetic average of quantitative observations in a sample."
+        },
+        {
+          "term": "Median",
+          "definition": "The midpoint of an ordered quantitative data set, with half of observations above and half below."
+        },
+        {
+          "term": "Standard Deviation",
+          "definition": "A measure of the typical distance of data points from the sample mean."
+        },
+        {
+          "term": "Five-Number Summary",
+          "definition": "A set of descriptive measures including the minimum, first quartile (Q1), median, third quartile (Q3), and maximum."
+        },
+        {
+          "term": "Interquartile Range (IQR)",
+          "definition": "A measure of spread equal to Q3 minus Q1, representing the middle 50% of the data."
+        },
+        {
+          "term": "Boxplot",
+          "definition": "A graphical display that uses the five-number summary to show the distribution, spread, and potential outliers of a quantitative variable."
+        }
+      ],
+      "examples": [
+        "Constructing a histogram for monthly sales revenue to assess skewness and identify outliers.",
+        "Using a bar chart to compare percentages of customers by membership tier."
+      ]
+    },
+    {
+      "heading": "Probability Foundations",
+      "summary": "This section introduces fundamental probability concepts, notation, and rules that underpin statistical inference. Students learn event relationships including unions, intersections, complements, and mutual exclusivity, as well as the Law of Large Numbers. Visual tools such as Venn diagrams support reasoning about event relationships and calculations.",
+      "keyPoints": [
+        "Key rules include complement, addition rule for unions, and identification of mutually exclusive events.",
+        "The Law of Large Numbers states that long-run relative frequencies approach true probabilities as the number of trials grows.",
+        "Venn diagrams help visualize unions, intersections, and complements."
+      ],
+      "terms": [
+        {
+          "term": "Sample Space",
+          "definition": "The set of all possible outcomes of a random experiment."
+        },
+        {
+          "term": "Event",
+          "definition": "A subset of the sample space representing outcomes of interest."
+        },
+        {
+          "term": "Union (A ∪ B)",
+          "definition": "The event that at least one of A or B occurs."
+        },
+        {
+          "term": "Intersection (A ∩ B)",
+          "definition": "The event that both A and B occur simultaneously."
+        },
+        {
+          "term": "Complement (A^c)",
+          "definition": "The event that A does not occur."
+        },
+        {
+          "term": "Mutually Exclusive Events",
+          "definition": "Events that cannot occur at the same time, implying their intersection is empty."
+        },
+        {
+          "term": "Law of Large Numbers",
+          "definition": "A principle stating that as the number of trials increases, the sample proportion converges to the true probability."
+        }
+      ],
+      "examples": [
+        "Using the addition rule to compute P(A ∪ B) = P(A) + P(B) − P(A ∩ B) for overlapping marketing segments."
+      ]
+    },
+    {
+      "heading": "Conditional Probability and Independence",
+      "summary": "Students learn how probabilities change given new information, and how to organize conditional and joint probabilities using tables and tree diagrams. The section defines marginal, joint, and conditional distributions, the multiplication rule, and the criteria for independence. These tools are essential for modeling sequential events and dependencies in business contexts.",
+      "keyPoints": [
+        "Conditional probability quantifies P(A|B), the probability of A given that B has occurred.",
+        "Joint probability tables decompose joint and marginal distributions; tree diagrams organize sequential conditional probabilities.",
+        "Independence is characterized by P(A|B) = P(A) or equivalently P(A ∩ B) = P(A)P(B)."
+      ],
+      "terms": [
+        {
+          "term": "Conditional Probability",
+          "definition": "The probability of an event A given that another event B has occurred, denoted P(A|B)."
+        },
+        {
+          "term": "Joint Probability",
+          "definition": "The probability that two events occur together, denoted P(A ∩ B)."
+        },
+        {
+          "term": "Marginal Probability",
+          "definition": "The probability of a single event obtained by summing joint probabilities over other events."
+        },
+        {
+          "term": "Tree Diagram",
+          "definition": "A branching visualization that represents sequences of events and their conditional probabilities."
+        },
+        {
+          "term": "Multiplication Rule",
+          "definition": "For any events A and B, P(A ∩ B) = P(B)P(A|B) = P(A)P(B|A)."
+        },
+        {
+          "term": "Independent Events",
+          "definition": "Events for which the occurrence of one does not change the probability of the other."
+        }
+      ],
+      "examples": [
+        "Building a tree diagram to track conversion probabilities across multiple stages of a sales funnel."
+      ]
+    },
+    {
+      "heading": "Random Variables and the Normal Distribution",
+      "summary": "This section introduces random variables and their probability distributions, distinguishing between discrete and continuous types. It emphasizes the properties and uses of the normal distribution for calculating probabilities and percentiles. Understanding these concepts prepares students for inference topics that rely on distributional assumptions.",
+      "keyPoints": [
+        "Discrete random variables take countable values; continuous random variables take values on intervals.",
+        "The normal distribution is symmetric and bell-shaped with mean equal to median.",
+        "Percentiles and probabilities under the normal curve support decision-making and benchmarking."
+      ],
+      "terms": [
+        {
+          "term": "Random Variable",
+          "definition": "A numerical outcome of a random process, assigning a real value to each outcome in the sample space."
+        },
+        {
+          "term": "Discrete Random Variable",
+          "definition": "A random variable with a countable set of possible values."
+        },
+        {
+          "term": "Continuous Random Variable",
+          "definition": "A random variable that can take any value within an interval of real numbers."
+        },
+        {
+          "term": "Probability Distribution",
+          "definition": "A function that assigns probabilities to the values or intervals of a random variable."
+        },
+        {
+          "term": "Normal Distribution",
+          "definition": "A continuous, symmetric, bell-shaped distribution fully characterized by its mean and standard deviation."
+        },
+        {
+          "term": "Percentile",
+          "definition": "A value below which a specified percentage of observations fall."
+        }
+      ],
+      "examples": [
+        "Modeling the number of daily website sign-ups as discrete and delivery times as continuous, and using the normal model to estimate on-time delivery rates."
+      ]
+    },
+    {
+      "heading": "Random Variables and Probability Distributions",
+      "summary": "Random variables are categorized as discrete or continuous, each requiring different probability tools. Discrete variables take countable values with probabilities that sum to one, while continuous variables take values on intervals and are described by density curves. Understanding these distinctions enables correct calculation of probabilities and selection of appropriate models. Common continuous distributions include the Normal distribution, which is foundational for many inferential methods.",
+      "keyPoints": [
+        "Discrete random variables have countable outcomes with a probability mass function; probabilities are nonnegative and sum to one.",
+        "Continuous random variables take values on intervals and are described by probability density functions; probabilities are areas under the curve.",
+        "Common continuous distributions include the Normal distribution, widely used in business and quality control settings.",
+        "Valid discrete probability distributions must assign 0 ≤ P(x) ≤ 1 and sum of P(x) over all x equals 1."
+      ],
+      "terms": [
+        {
+          "term": "Discrete Random Variable",
+          "definition": "A variable whose possible values are countable and for which probabilities are assigned to each specific value."
+        },
+        {
+          "term": "Continuous Random Variable",
+          "definition": "A variable that can take any value in one or more intervals on the real line and is described by a probability density function."
+        },
+        {
+          "term": "Probability Mass Function (PMF)",
+          "definition": "A function that gives P(X = x) for each value x of a discrete random variable."
+        },
+        {
+          "term": "Probability Density Function (PDF)",
+          "definition": "A nonnegative function whose area over an interval gives the probability that a continuous random variable falls in that interval."
+        }
+      ],
+      "examples": [
+        "Number of customer complaints in a day (discrete) vs. the time a customer spends in a store (continuous)."
+      ]
+    },
+    {
+      "heading": "The Normal Distribution and Z-Scores",
+      "summary": "The Normal distribution is a symmetric, bell-shaped distribution characterized by its mean and standard deviation. The empirical rule (68-95-99.7) approximates the proportion of observations within one, two, and three standard deviations of the mean. Standardization to the standard normal distribution using z-scores allows the use of common tables or software for probabilities and percentiles. These tools support real-world risk assessments when data are approximately normal.",
+      "keyPoints": [
+        "A Normal distribution is fully specified by its mean (center) and standard deviation (spread).",
+        "Empirical rule: about 68%, 95%, and 99.7% of values lie within 1, 2, and 3 standard deviations of the mean.",
+        "The standard normal distribution has mean 0 and standard deviation 1; z-scores place values on this scale.",
+        "Probabilities and percentiles for normal variables are found by converting to z and using tables or software."
+      ],
+      "terms": [
+        {
+          "term": "Normal Distribution",
+          "definition": "A continuous, symmetric, bell-shaped distribution defined by parameters μ (mean) and σ (standard deviation)."
+        },
+        {
+          "term": "Empirical Rule",
+          "definition": "A heuristic stating that approximately 68%, 95%, and 99.7% of normal data fall within 1, 2, and 3 standard deviations of the mean, respectively."
+        },
+        {
+          "term": "Standard Normal Distribution",
+          "definition": "The Normal distribution with mean 0 and standard deviation 1, denoted Z."
+        },
+        {
+          "term": "Z-Score",
+          "definition": "A standardized value computed as z = (x − μ) / σ that measures how many standard deviations x is from the mean."
+        }
+      ],
+      "examples": [
+        "If X ~ Normal(70, 10), then x = 85 has z = (85 − 70)/10 = 1.5."
+      ]
+    },
+    {
+      "heading": "Sampling and Bias: Collecting Data Properly",
+      "summary": "Sound statistical inference depends on unbiased, representative samples. Random sampling schemes such as simple random, systematic, and stratified sampling reduce bias, while poor methods like convenience or voluntary response sampling can distort results. Using software to implement random sampling helps ensure transparency and reproducibility. Recognizing and avoiding biased schemes safeguards the validity of conclusions.",
+      "keyPoints": [
+        "Statistical inference draws conclusions about a population using information from a sample.",
+        "Random sampling (simple, systematic, stratified) helps minimize selection bias.",
+        "Biased sampling (e.g., convenience or voluntary response) can invalidate inferences.",
+        "Software can generate reproducible random samples from large populations."
+      ],
+      "terms": [
+        {
+          "term": "Population",
+          "definition": "The complete set of individuals or items of interest."
+        },
+        {
+          "term": "Sample",
+          "definition": "A subset of the population selected for analysis."
+        },
+        {
+          "term": "Parameter",
+          "definition": "A numerical summary describing a characteristic of a population (e.g., μ, p)."
+        },
+        {
+          "term": "Statistic",
+          "definition": "A numerical summary computed from sample data (e.g., x̄, p̂)."
+        },
+        {
+          "term": "Simple Random Sample (SRS)",
+          "definition": "A sample in which every possible subset of the given size has an equal chance of being selected."
+        },
+        {
+          "term": "Stratified Sampling",
+          "definition": "A sampling method that divides the population into homogeneous groups (strata) and randomly samples within each stratum, often proportionally."
+        },
+        {
+          "term": "Systematic Sampling",
+          "definition": "A sampling method that selects every k-th unit from an ordered list, starting from a random point."
+        },
+        {
+          "term": "Sampling Bias",
+          "definition": "Systematic error introduced by nonrandom sampling, causing the sample to misrepresent the population."
+        }
+      ],
+      "examples": [
+        "Surveying every 50th customer entering a store (systematic) versus only surveying customers who volunteer online (voluntary response, biased)."
+      ]
+    },
+    {
+      "heading": "Sampling Distributions and the Central Limit Theorem",
+      "summary": "Sampling distributions describe how a statistic varies across repeated samples from the same population. For the sample mean, the Central Limit Theorem (CLT) states that its sampling distribution becomes approximately normal as sample size increases, regardless of the population’s shape. The mean of x̄ equals the population mean μ, and its standard error is σ/√n, quantifying variability due to sampling. Recognizing when CLT conditions are met is critical for valid probability calculations and inference.",
+      "keyPoints": [
+        "The sampling distribution of x̄ has mean μ and standard error σ/√n when sampling from a population with standard deviation σ.",
+        "By the CLT, x̄ is approximately normal for large n, or exactly normal if the population is normal.",
+        "Larger sample sizes reduce sampling variability (smaller standard error).",
+        "CLT-based methods require independence and sufficiently large n (commonly n ≥ 30 if population shape is unknown)."
+      ],
+      "terms": [
+        {
+          "term": "Sampling Distribution",
+          "definition": "The probability distribution of a statistic computed from all possible samples of a fixed size from a population."
+        },
+        {
+          "term": "Central Limit Theorem (CLT)",
+          "definition": "A theorem stating that, for sufficiently large sample size, the sampling distribution of the sample mean is approximately normal, regardless of the population distribution."
+        },
+        {
+          "term": "Standard Error (of x̄)",
+          "definition": "The standard deviation of the sampling distribution of the sample mean, equal to σ/√n when σ is known."
+        }
+      ],
+      "examples": [
+        "Even if individual transaction amounts are right-skewed, the average of 40 transactions is approximately normal by the CLT."
+      ]
+    },
+    {
+      "heading": "Point and Interval Estimation",
+      "summary": "Point estimates provide single-number guesses for parameters, while interval estimates (confidence intervals) provide a range of plausible values. Confidence intervals combine a point estimate, standard error, and a critical value to achieve a stated confidence level. The margin of error quantifies the maximum expected estimation error due to sampling. Selecting a confidence level involves trading off precision (narrowness) and confidence (coverage).",
+      "keyPoints": [
+        "A confidence interval has the form estimate ± (critical value × standard error).",
+        "Margin of error increases with higher confidence levels and larger variability, and decreases with larger sample sizes.",
+        "Critical values come from the standard normal distribution when σ is known.",
+        "Confidence refers to long-run coverage across repeated samples, not the probability for a specific realized interval."
+      ],
+      "terms": [
+        {
+          "term": "Point Estimate",
+          "definition": "A single-value estimate of a population parameter (e.g., x̄ for μ, p̂ for p)."
+        },
+        {
+          "term": "Confidence Interval (CI)",
+          "definition": "An interval constructed from sample data intended to contain the true parameter with a specified confidence level."
+        },
+        {
+          "term": "Margin of Error (E)",
+          "definition": "Half the width of a confidence interval; equals the critical value times the standard error."
+        },
+        {
+          "term": "Critical Value",
+          "definition": "A quantile from a reference distribution (e.g., z*) used to achieve the desired confidence level."
+        }
+      ],
+      "examples": [
+        "A 95% CI for a mean might be reported as 50.0 ± 1.96(σ/√n), indicating the tradeoff between precision and confidence."
+      ]
+    },
+    {
+      "heading": "Confidence Intervals for a Mean (Sigma Known) and Proportions",
+      "summary": "When the population standard deviation σ is known, a z-based confidence interval for the mean is appropriate. For proportions, intervals are based on the sampling distribution of p̂ with standard error √[p̂(1−p̂)/n], provided sample size conditions are met. Planning studies often requires computing the sample size needed to achieve a desired margin of error. Correct interpretation of intervals is always in the context of the original problem.",
+      "keyPoints": [
+        "CI for a mean with known σ: x̄ ± z* (σ/√n).",
+        "Sample size for mean with known σ: n = (z*σ/E)^2, rounded up.",
+        "CI for a single proportion: p̂ ± z* √[p̂(1−p̂)/n], with checks such as np̂ ≥ 10 and n(1−p̂) ≥ 10.",
+        "For unknown p in planning, a conservative choice p = 0.5 maximizes required n."
+      ],
+      "terms": [
+        {
+          "term": "Sample Proportion (p̂)",
+          "definition": "The fraction of sample units with a specified attribute, equal to x/n where x is the count of successes."
+        },
+        {
+          "term": "Standard Error of p̂",
+          "definition": "The standard deviation of the sampling distribution of p̂, approximated by √[p̂(1−p̂)/n] when n is sufficiently large."
+        }
+      ],
+      "examples": [
+        "To achieve E = 2 with σ = 10 at 95% confidence (z* ≈ 1.96), require n = (1.96×10/2)^2 ≈ 97."
+      ]
+    },
+    {
+      "heading": "Hypothesis Testing Basics",
+      "summary": "Hypothesis testing formalizes decisions about population parameters using sample data. The process starts with stating null and alternative hypotheses, selecting a significance level, and computing a test statistic and p-value. Conclusions compare the p-value to the significance level to decide whether to reject the null hypothesis. Understanding Type I and Type II errors and selecting appropriate tests for means and proportions are central to sound inference.",
+      "keyPoints": [
+        "Null hypothesis (H0) represents the status quo; the alternative (H1/Ha) represents the research claim.",
+        "The p-value quantifies the strength of evidence against H0; reject H0 if p-value ≤ α.",
+        "Type I error is rejecting a true H0; Type II error is failing to reject a false H0.",
+        "Use a z-test for a mean when σ is known; use one-proportion z procedures for a single population proportion."
+      ],
+      "terms": [
+        {
+          "term": "Significance Level (α)",
+          "definition": "The probability of a Type I error tolerated by the test, used as a threshold for decision-making."
+        },
+        {
+          "term": "P-Value",
+          "definition": "The probability, under H0, of obtaining a test statistic as extreme as or more extreme than the observed value."
+        },
+        {
+          "term": "Type I Error",
+          "definition": "Incorrectly rejecting a true null hypothesis."
+        },
+        {
+          "term": "Type II Error",
+          "definition": "Failing to reject a false null hypothesis."
+        }
+      ],
+      "examples": [
+        "Testing whether a new ad increases conversion rate: H0: p = p0 vs. Ha: p > p0; reject H0 if the one-sided p-value ≤ α."
+      ]
+    },
+    {
+      "heading": "Foundations of Hypothesis Testing in Business",
+      "summary": "Hypothesis testing is a structured framework for using sample data to evaluate business claims and guide decisions. It relies on posing a null hypothesis that represents the status quo and an alternative hypothesis that represents a meaningful change or effect. The direction of the alternative can be lower one-sided, upper one-sided, or two-sided depending on the question of interest. Proper formulation of hypotheses ensures that evidence from data is assessed against the correct benchmark.",
+      "keyPoints": [
+        "Primary purpose: determine if observed differences are likely due to chance or represent real effects.",
+        "Null hypothesis (H0) states no change or benchmark value; alternative hypothesis (Ha) states the proposed effect.",
+        "Formulate H0 and Ha directly from the business question.",
+        "Choose lower one-sided, upper one-sided, or two-sided alternatives based on directional interest."
+      ],
+      "terms": [
+        {
+          "term": "Hypothesis Test",
+          "definition": "A statistical procedure that uses sample data to evaluate competing claims about a population parameter."
+        },
+        {
+          "term": "Null Hypothesis (H0)",
+          "definition": "The default claim of no effect, no difference, or a specific benchmark value against which evidence is evaluated."
+        },
+        {
+          "term": "Alternative Hypothesis (Ha)",
+          "definition": "The competing claim indicating a meaningful effect or difference that the test seeks evidence to support."
+        },
+        {
+          "term": "One-Sided Alternative",
+          "definition": "An alternative hypothesis that specifies direction (greater than or less than a benchmark)."
+        },
+        {
+          "term": "Two-Sided Alternative",
+          "definition": "An alternative hypothesis that allows for differences in either direction (not equal to a benchmark)."
+        }
+      ],
+      "examples": [
+        "Comparing store traffic before and after a promotion to see if average visitors increased.",
+        "Evaluating whether a new accounting system reduces average monthly costs."
+      ]
+    },
+    {
+      "heading": "Test Statistics, P-values, and Significance",
+      "summary": "The test statistic quantifies how far a sample result is from what would be expected if the null hypothesis were true. The p-value reports the probability of observing a result at least as extreme as the sample, assuming the null is true. By comparing the p-value to a pre-set significance level, analysts decide whether the data provide sufficient evidence against the null. Although illustrated with the one-sample z test for a mean, these concepts generalize to many tests.",
+      "keyPoints": [
+        "A test statistic measures discrepancy between observed sample outcomes and the null expectation.",
+        "The p-value is the probability of observing such an extreme result if H0 is true.",
+        "The significance level (alpha) sets the threshold for rejecting H0.",
+        "The one-sample z test for a mean illustrates these ideas when the population standard deviation is known."
+      ],
+      "terms": [
+        {
+          "term": "Test Statistic",
+          "definition": "A standardized value that measures how far the sample estimate is from the null hypothesis, relative to its standard error."
+        },
+        {
+          "term": "P-value",
+          "definition": "The probability, under the assumption that the null hypothesis is true, of obtaining a result as extreme or more extreme than the one observed."
+        },
+        {
+          "term": "Significance Level (alpha)",
+          "definition": "A pre-specified threshold for the probability of a Type I error; used to judge whether the p-value indicates sufficient evidence against H0."
+        },
+        {
+          "term": "One-Sample z Test for a Mean",
+          "definition": "A hypothesis test for a population mean when the population standard deviation is known and sampling is appropriate."
+        },
+        {
+          "term": "Standard Error",
+          "definition": "The estimated standard deviation of a sampling distribution used for standardizing a test statistic."
+        }
+      ],
+      "examples": [
+        "Testing whether the average checkout time differs from 4 minutes using a z statistic and interpreting the resulting p-value."
+      ]
+    },
+    {
+      "heading": "Communicating Hypothesis Test Conclusions",
+      "summary": "Effective conclusions go beyond simply stating 'reject' or 'fail to reject' the null. Conclusions should be framed in terms of the alternative hypothesis, clearly convey the practical meaning in context, and reference the statistical evidence. A four-part conclusion template ensures clarity: state the claim, decision and evidence, interpretation in context, and potential implications.",
+      "keyPoints": [
+        "Phrase conclusions in terms of the alternative for intuitive communication.",
+        "Match the direction of the conclusion to the alternative and the p-value.",
+        "Use a four-part structure: claim, decision with evidence, contextual interpretation, and implications.",
+        "Highlight practical meaning, not just statistical calculations."
+      ],
+      "terms": [
+        {
+          "term": "Four-Part Conclusion",
+          "definition": "A structured summary including the claim tested, the decision with statistical evidence, an interpretation in context, and potential implications."
+        },
+        {
+          "term": "Decision Rule",
+          "definition": "The criterion for rejecting or failing to reject H0, commonly comparing p-value to alpha."
+        },
+        {
+          "term": "Practical Implication",
+          "definition": "The real-world importance or actionability of the statistical finding."
+        }
+      ],
+      "examples": [
+        "The data provide evidence that the new process reduced mean wait time (p = 0.02), suggesting the rollout could lower labor costs."
+      ]
+    },
+    {
+      "heading": "Errors and Limitations in Hypothesis Testing",
+      "summary": "Hypothesis testing carries risks of Type I and Type II errors, which correspond to incorrect rejections and failures to reject the null. Sample size affects standard errors, power, and the likelihood of detecting meaningful effects. Analysts must also distinguish statistical significance from practical importance and understand how two-sided tests relate to confidence intervals.",
+      "keyPoints": [
+        "Type I error: rejecting a true null; Type II error: failing to reject a false null.",
+        "Larger samples lower standard errors, increase power, and can reduce Type II errors.",
+        "Statistically significant results may lack practical significance, especially with very large samples.",
+        "A two-sided hypothesis test at level alpha aligns with whether a 100(1 − alpha)% confidence interval includes the null value."
+      ],
+      "terms": [
+        {
+          "term": "Type I Error",
+          "definition": "Incorrectly rejecting a true null hypothesis; probability controlled by alpha."
+        },
+        {
+          "term": "Type II Error",
+          "definition": "Failing to reject a false null hypothesis; its complement relates to the test's power."
+        },
+        {
+          "term": "Power",
+          "definition": "The probability that a test correctly rejects a false null hypothesis."
+        },
+        {
+          "term": "Statistical Significance",
+          "definition": "Evidence that an observed effect is unlikely under the null hypothesis, as judged by the p-value and alpha."
+        },
+        {
+          "term": "Confidence Interval",
+          "definition": "A range of plausible values for a parameter; for two-sided tests, it complements hypothesis testing decisions."
+        }
+      ],
+      "examples": [
+        "A screening test yielding many false positives (Type I errors) can cause unnecessary follow-ups.",
+        "A huge A/B test may find a trivial conversion increase statistically significant but not worth the implementation cost."
+      ]
+    },
+    {
+      "heading": "Inference for a Population Proportion",
+      "summary": "When outcomes are categorical, proportions summarize the population characteristic of interest. The sample proportion has a sampling distribution that, under the Central Limit Theorem, is approximately normal for sufficiently large samples. Understanding the distinction between population, sample, and sampling distribution is essential for valid inference.",
+      "keyPoints": [
+        "The parameter p is the true population proportion; the statistic p-hat estimates p from a sample.",
+        "The sampling distribution of p-hat is approximately normal when the sample is large enough.",
+        "Distinguish population, sample, and sampling distribution to avoid interpretation errors."
+      ],
+      "terms": [
+        {
+          "term": "Population Proportion (p)",
+          "definition": "The true fraction of the population with a specified characteristic."
+        },
+        {
+          "term": "Sample Proportion (p-hat)",
+          "definition": "The fraction observed in a sample; an estimator of p."
+        },
+        {
+          "term": "Sampling Distribution",
+          "definition": "The probability distribution of a statistic over repeated samples under the same design."
+        },
+        {
+          "term": "Central Limit Theorem for Proportions",
+          "definition": "For large samples, the distribution of p-hat is approximately normal with mean p."
+        }
+      ],
+      "examples": [
+        "Estimating the proportion of app users who click an advertisement."
+      ]
+    },
+    {
+      "heading": "Estimating and Testing a Population Proportion",
+      "summary": "Confidence intervals for a population proportion quantify estimation uncertainty and guide decision-making, such as in polling or quality control. Planning sample size targets a desired margin of error before data collection. Hypothesis testing for a proportion follows the standard steps with the one-proportion z test, using the null value to compute the standard error.",
+      "keyPoints": [
+        "Construct and interpret a z confidence interval for a population proportion.",
+        "Determine sample size to achieve a desired margin of error in proportion estimates.",
+        "Conduct a one-proportion z test using the null proportion in the standard error."
+      ],
+      "terms": [
+        {
+          "term": "Margin of Error",
+          "definition": "Half the width of a confidence interval; decreases as sample size increases."
+        },
+        {
+          "term": "One-Proportion z Test",
+          "definition": "A hypothesis test for a single population proportion using a z statistic based on the null proportion."
+        }
+      ],
+      "examples": [
+        "Testing whether a product's defect rate exceeds a specified standard.",
+        "Estimating the share of voters favoring a policy with a stated level of confidence."
+      ]
+    },
+    {
+      "heading": "One-Sample t Procedures for a Mean",
+      "summary": "When the population standard deviation is unknown, the t distribution enables inference about a population mean using only sample data. The one-sample t confidence interval and t test are especially useful for small to moderate sample sizes. Analysts must state hypotheses, check conditions, compute the test statistic and degrees of freedom, obtain p-values or critical values, and interpret results in context.",
+      "keyPoints": [
+        "t distributions have heavier tails than the normal; the shape depends on degrees of freedom.",
+        "Degrees of freedom typically equal n − 1 for one-sample t procedures.",
+        "Use t procedures when sigma is unknown; use z when sigma is known and conditions hold.",
+        "Software can provide exact p-values and critical values for t tests and intervals."
+      ],
+      "terms": [
+        {
+          "term": "t Distribution",
+          "definition": "A family of distributions used for inference about a mean when the population standard deviation is unknown."
+        },
+        {
+          "term": "Degrees of Freedom (df)",
+          "definition": "A parameter indexing the t distribution, commonly n − 1 for a one-sample t procedure."
+        },
+        {
+          "term": "One-Sample t Test",
+          "definition": "A hypothesis test comparing a sample mean to a hypothesized value when sigma is unknown."
+        },
+        {
+          "term": "Critical Value",
+          "definition": "A cutoff from a reference distribution used to define rejection regions for hypothesis tests."
+        }
+      ],
+      "examples": [
+        "Testing whether the average customer satisfaction score differs from 80 using a small sample and unknown sigma."
+      ]
+    },
+    {
+      "heading": "Comparing Two Groups: Two Means and Proportions",
+      "summary": "Business decisions often require comparing two groups, such as campaigns, products, or customer segments. Two-sample procedures extend single-sample inference to test whether group differences are statistically significant. These analyses rely on the same principles from earlier weeks: clear hypotheses, appropriate test statistics, p-values, and context-rich conclusions.",
+      "keyPoints": [
+        "Use a two-sample t test to compare mean outcomes between two independent groups.",
+        "Compare two proportions to evaluate differences in categorical outcomes across groups.",
+        "Apply the full hypothesis testing framework and communicate practical implications."
+      ],
+      "terms": [
+        {
+          "term": "Two-Sample t Test",
+          "definition": "A test comparing the means of two independent groups to assess whether a difference exists."
+        },
+        {
+          "term": "Difference in Proportions",
+          "definition": "The contrast between two population proportions; can be estimated and tested with appropriate procedures."
+        }
+      ],
+      "examples": [
+        "Assessing whether Campaign A generates more social media interactions than Campaign B."
+      ]
+    },
+    {
+      "heading": "Comparing Two Independent Means: Two-Sample t Procedures",
+      "summary": "This section explains how to compare a quantitative variable between two independent groups using two-sample t procedures. It covers visual exploration with side-by-side boxplots, condition checks, and both estimation (confidence intervals) and hypothesis testing for the difference in population means. The Welch two-sample t test with Satterthwaite degrees of freedom is emphasized because equal variances are not generally required.",
+      "keyPoints": [
+        "Use side-by-side boxplots and group summaries (n, mean, standard deviation) to compare groups visually and numerically.",
+        "Check conditions: independent samples, approximate normality of each group or sufficiently large n; equal variances are not required for Welch’s t.",
+        "Compute a confidence interval for μ1 − μ2 and conduct a hypothesis test using the Welch t statistic and Satterthwaite degrees of freedom.",
+        "Interpret the interval and p-value in context; software and hand calculations should agree up to rounding."
+      ],
+      "terms": [
+        {
+          "term": "Two-sample t test (Welch)",
+          "definition": "A hypothesis test for the difference between two independent population means that does not assume equal variances."
+        },
+        {
+          "term": "Satterthwaite degrees of freedom",
+          "definition": "An approximate degrees-of-freedom formula used in Welch’s two-sample t procedures when population variances are not assumed equal."
+        },
+        {
+          "term": "Side-by-side boxplot",
+          "definition": "A graphical display placing boxplots for groups next to each other to compare medians, spreads, and potential outliers across groups."
+        }
+      ],
+      "examples": [
+        "Comparing average exam scores between two different course sections."
+      ]
+    },
+    {
+      "heading": "Comparing Dependent Samples: Matched Pairs t Procedures",
+      "summary": "This section focuses on comparisons where observations are naturally paired, such as before–after measurements on the same units. Analysis reduces to a one-sample t procedure on the differences, enabling estimation and testing of the mean difference. Clear identification of dependent versus independent designs is essential.",
+      "keyPoints": [
+        "Identify dependent (paired) designs, such as pre–post measures or matched subjects.",
+        "Analyze the set of paired differences: check conditions, then perform a one-sample t test/interval on the mean difference μd.",
+        "State hypotheses about μd, compute t = (d̄ − μd,0) / (sd / √n), obtain the p-value, and interpret in context."
+      ],
+      "terms": [
+        {
+          "term": "Matched pairs",
+          "definition": "A study design where observations come in natural pairs (e.g., before–after on the same unit or matched subjects), creating dependent samples."
+        },
+        {
+          "term": "Mean difference (μd)",
+          "definition": "The population mean of the paired differences, serving as the parameter in matched pairs t procedures."
+        }
+      ],
+      "examples": [
+        "Measuring air quality index (AQI) at locations before and after a new environmental policy to assess improvement."
+      ]
+    },
+    {
+      "heading": "Comparing Two Proportions: Two-Proportion z Procedures",
+      "summary": "This section addresses comparing a categorical outcome between two independent groups using two-proportion z methods. It explains how to visualize with two-way tables and side-by-side bar charts, verify conditions for normal approximation, and perform both confidence intervals and hypothesis tests for p1 − p2. Proper use of the pooled proportion in hypothesis tests is highlighted.",
+      "keyPoints": [
+        "Summarize with a two-way table and visualize with side-by-side bar charts of conditional proportions.",
+        "Check independence and success–failure counts; for tests, use the pooled proportion when H0: p1 = p2.",
+        "Compute a confidence interval for p1 − p2 and conduct a z test; interpret magnitude and direction in context."
+      ],
+      "terms": [
+        {
+          "term": "Two-proportion z test",
+          "definition": "A hypothesis test for the difference between two independent population proportions, typically using a pooled estimate under H0: p1 = p2."
+        },
+        {
+          "term": "Two-way table",
+          "definition": "A contingency table that cross-classifies counts for two categorical variables or a categorical variable by group."
+        },
+        {
+          "term": "Side-by-side bar chart",
+          "definition": "A bar chart displaying conditional proportions for groups next to each other to compare categories across groups."
+        }
+      ],
+      "examples": [
+        "Comparing engagement rates for educational posts versus contest posts on social media."
+      ]
+    },
+    {
+      "heading": "Chi-Square Goodness-of-Fit: Comparing One Categorical Distribution to a Claim",
+      "summary": "This section covers the chi-square goodness-of-fit test for evaluating whether an observed categorical distribution differs from a specified or historical distribution. It introduces observed versus expected counts, the chi-square test statistic, its right-skewed distribution, and degrees of freedom. Condition checks and contextual interpretation are emphasized.",
+      "keyPoints": [
+        "Translate a claimed distribution into expected counts and compare to observed counts from a single sample.",
+        "Compute χ2 = Σ (O − E)² / E with df = k − 1 for k categories; p-values come from the right tail of the chi-square distribution.",
+        "Check that expected counts are sufficiently large (commonly at least 5) and that observations are independent."
+      ],
+      "terms": [
+        {
+          "term": "Observed count (O)",
+          "definition": "The actual frequency recorded in each category from the sample."
+        },
+        {
+          "term": "Expected count (E)",
+          "definition": "The theoretical frequency in each category under the null distribution."
+        },
+        {
+          "term": "Chi-square statistic (χ2)",
+          "definition": "A measure of discrepancy between observed and expected counts, defined as Σ (O − E)² / E."
+        }
+      ],
+      "examples": [
+        "Testing whether current preferences for work arrangements match pre-pandemic proportions."
+      ]
+    },
+    {
+      "heading": "Chi-Square Test of Equal Proportions (Homogeneity): Comparing 3+ Groups",
+      "summary": "This section explains how to compare a categorical variable across three or more independent populations with the chi-square test of equal proportions (homogeneity). It uses contingency tables to compute expected counts and the chi-square statistic, with degrees of freedom (r − 1)(c − 1). Results are interpreted to assess whether at least one group’s proportion differs.",
+      "keyPoints": [
+        "Use conditional distributions and side-by-side bar charts to compare proportions across 3+ groups.",
+        "Compute expected counts E = (row total × column total) / grand total; test uses χ2 with df = (r − 1)(c − 1).",
+        "Check expected counts and independence; a significant result indicates at least one group differs in proportion."
+      ],
+      "terms": [
+        {
+          "term": "Homogeneity test",
+          "definition": "A chi-square test that assesses whether multiple populations share the same categorical distribution."
+        },
+        {
+          "term": "Degrees of freedom (table)",
+          "definition": "For an r × c table, the chi-square test uses df = (r − 1)(c − 1)."
+        }
+      ],
+      "examples": [
+        "Comparing A-grade rates across three course sections."
+      ]
+    },
+    {
+      "heading": "Chi-Square Test of Independence: Assessing Association Between Two Categorical Variables",
+      "summary": "This section introduces the chi-square test of independence to determine whether two categorical variables measured on a single population are related. It uses the same computation as the homogeneity test but answers a different question about association. Interpretation focuses on whether the variables are independent or dependent.",
+      "keyPoints": [
+        "Organize data into an r × c contingency table; compute expected counts under independence.",
+        "Use χ2 with df = (r − 1)(c − 1) and right-tailed p-values; significant results indicate an association.",
+        "Distinguish independence (one population, two variables) from homogeneity (multiple populations)."
+      ],
+      "terms": [
+        {
+          "term": "Independence test",
+          "definition": "A chi-square test that evaluates whether two categorical variables measured on the same population are statistically independent."
+        },
+        {
+          "term": "Contingency table",
+          "definition": "A table that displays the joint frequency distribution of two categorical variables."
+        }
+      ],
+      "examples": [
+        "Testing whether job level is associated with preferred work arrangement in a single company survey."
+      ]
+    },
+    {
+      "heading": "Interpreting Intervals and Tests; Software and Hand Calculations",
+      "summary": "This section consolidates interpretation of confidence intervals and hypothesis tests for differences in means and proportions. It emphasizes drawing practical insights in context and verifying calculations by hand and with software. Appropriate visual displays should accompany inference to communicate findings clearly.",
+      "keyPoints": [
+        "Confidence intervals provide plausible ranges for differences; hypothesis tests quantify evidence via p-values.",
+        "Always link conclusions to the original context, addressing magnitude, direction, and practical importance.",
+        "Use software for accuracy and efficiency but understand hand-calculation steps to validate results."
+      ],
+      "terms": [
+        {
+          "term": "Confidence interval interpretation",
+          "definition": "A statement relating the interval’s range to the parameter of interest, avoiding probabilistic claims about the fixed parameter."
+        },
+        {
+          "term": "p-value",
+          "definition": "The probability, under the null hypothesis, of obtaining a test statistic at least as extreme as the observed value."
+        }
+      ],
+      "examples": [
+        "Reporting that the mean score in Group A exceeds Group B by 1.2 to 4.8 points with 95% confidence, implying a practically meaningful gap."
+      ]
+    },
+    {
+      "heading": "Association in Categorical Data: Chi-Square Test for Independence",
+      "summary": "The chi-square test for independence evaluates whether two categorical variables are associated. It compares observed counts in a contingency table to expected counts under the assumption of independence, yielding a test statistic, degrees of freedom, and a p-value. Visual tools like conditional distributions and side-by-side or stacked bar charts support interpretation. Results are interpreted in the context of the original questions to provide meaningful insights.",
+      "keyPoints": [
+        "Use the chi-square test for independence to assess association between two categorical variables.",
+        "State H0: the variables are independent; Ha: the variables are associated.",
+        "Compute expected counts as (row total × column total) / grand total.",
+        "Calculate the chi-square statistic, its degrees of freedom ( (r−1)(c−1) ), and the p-value.",
+        "Interpret conditional distributions and use stacked or side-by-side bar charts to compare groups."
+      ],
+      "terms": [
+        {
+          "term": "Chi-square test for independence",
+          "definition": "A hypothesis test that determines whether two categorical variables are associated by comparing observed and expected counts in a contingency table."
+        },
+        {
+          "term": "Conditional distribution",
+          "definition": "The distribution of one categorical variable restricted to a specific level of another variable, typically expressed as within-row or within-column proportions."
+        },
+        {
+          "term": "Expected count",
+          "definition": "The count predicted under independence for a cell in a contingency table, computed as (row total × column total) / grand total."
+        },
+        {
+          "term": "Degrees of freedom (chi-square independence)",
+          "definition": "For an r×c contingency table, the degrees of freedom equal (r−1)(c−1)."
+        },
+        {
+          "term": "Side-by-side/stacked bar chart",
+          "definition": "Graphical displays used to compare categorical distributions across groups; side-by-side shows bars adjacent, while stacked accumulates segments within a single bar."
+        }
+      ],
+      "examples": [
+        "Testing whether beer preference differs by gender using a chi-square test on a gender × beer-type table.",
+        "Comparing preferred social media platforms across generations with side-by-side bar charts and a chi-square test."
+      ]
+    },
+    {
+      "heading": "Experiments and One-Way ANOVA Fundamentals",
+      "summary": "Experiments use deliberate interventions and random assignment to provide causal evidence about how a factor influences a response. One-way ANOVA tests whether three or more independent group means are equal by comparing variability between groups to variability within groups using the F distribution. Appropriate visualizations and software are emphasized for practical implementation and interpretation.",
+      "keyPoints": [
+        "Experiments, unlike purely observational sampling, can support causal conclusions when designed with random assignment.",
+        "One-way ANOVA is used to compare three or more independent group means.",
+        "The F statistic contrasts between-group variation with within-group variation.",
+        "Software facilitates computing ANOVA and creating clear visual comparisons."
+      ],
+      "terms": [
+        {
+          "term": "Experiment",
+          "definition": "A study where the researcher deliberately applies treatments (levels of a factor) with random assignment to examine causal effects on a response."
+        },
+        {
+          "term": "Factor and level",
+          "definition": "A factor is an explanatory variable manipulated by the experimenter; levels are the specific categories or settings of that factor."
+        },
+        {
+          "term": "Treatment",
+          "definition": "A specific factor level or combination of factor levels applied to experimental units."
+        },
+        {
+          "term": "Response variable",
+          "definition": "The outcome measured to assess the effect of treatments or predictors."
+        },
+        {
+          "term": "One-way ANOVA",
+          "definition": "A hypothesis test that assesses whether the means of three or more independent groups defined by a single factor are all equal."
+        },
+        {
+          "term": "F distribution",
+          "definition": "The reference distribution for ANOVA test statistics formed as a ratio of mean squares (variances)."
+        }
+      ],
+      "examples": [
+        "Randomly assigning stores to two pricing strategies to identify the more profitable approach.",
+        "Comparing average exam scores across three class sections using one-way ANOVA."
+      ]
+    },
+    {
+      "heading": "ANOVA Table, Sums of Squares, and Multiple Comparisons",
+      "summary": "Interpreting software output is central to ANOVA in practice. The ANOVA table partitions total variability into between-group and within-group components, converts sums of squares to mean squares, and reports an F statistic and p-value for decision-making. When ANOVA is significant, multiple comparisons must be addressed to avoid inflated Type I error.",
+      "keyPoints": [
+        "Total variability is partitioned into sums of squares between (SSB) and within (SSW).",
+        "Mean squares (MSB and MSW) are sums of squares divided by their respective degrees of freedom.",
+        "The F statistic equals MSB/MSW; a small p-value implies at least one mean differs.",
+        "Significant ANOVA results should be followed by multiple comparisons procedures to control familywise Type I error."
+      ],
+      "terms": [
+        {
+          "term": "Sum of Squares Between (SSB)",
+          "definition": "The component of total variation due to differences among group means."
+        },
+        {
+          "term": "Sum of Squares Within (SSW) / Error (SSE)",
+          "definition": "The component of total variation due to variability within groups."
+        },
+        {
+          "term": "Mean Square Between (MSB)",
+          "definition": "The between-groups sum of squares divided by its degrees of freedom; an estimate of systematic variability."
+        },
+        {
+          "term": "Mean Square Within (MSW)",
+          "definition": "The within-groups sum of squares divided by its degrees of freedom; an estimate of error variability."
+        },
+        {
+          "term": "ANOVA table",
+          "definition": "A summary table reporting sources of variation, sums of squares, degrees of freedom, mean squares, F statistic, and p-value."
+        },
+        {
+          "term": "Multiple comparisons",
+          "definition": "Post-ANOVA procedures that compare group means while controlling the overall Type I error rate."
+        }
+      ],
+      "examples": [
+        "Reading software output that reports F = 6.8 and p = 0.002, concluding not all means are equal, then conducting post-hoc comparisons."
+      ]
+    },
+    {
+      "heading": "Simple Linear Regression: Visualization, Correlation, and the Least Squares Line",
+      "summary": "Simple linear regression models the relationship between two quantitative variables to identify patterns and make predictions. Scatterplots visualize the form, direction, and strength of the relationship, while the correlation coefficient r quantifies linear association. The least squares regression line provides a predictive model by minimizing the sum of squared residuals.",
+      "keyPoints": [
+        "Use scatterplots to explore relationships between two quantitative variables.",
+        "Correlation coefficient r measures direction and strength of a linear relationship, but does not establish causation.",
+        "The least squares regression line models the mean response and minimizes the sum of squared residuals.",
+        "Distinguish explanatory (predictor) from response (outcome) variables."
+      ],
+      "terms": [
+        {
+          "term": "Scatterplot",
+          "definition": "A graph of paired quantitative data used to assess form, direction, and strength of a relationship."
+        },
+        {
+          "term": "Correlation coefficient (r)",
+          "definition": "A unitless measure from −1 to +1 that quantifies the strength and direction of a linear relationship."
+        },
+        {
+          "term": "Least squares regression line",
+          "definition": "The line that minimizes the sum of squared vertical deviations (residuals) between observed values and predicted values."
+        },
+        {
+          "term": "Explanatory variable",
+          "definition": "The variable used to predict or explain changes in the response; plotted on the x-axis."
+        },
+        {
+          "term": "Response variable",
+          "definition": "The outcome variable being predicted or explained; plotted on the y-axis."
+        }
+      ],
+      "examples": [
+        "Modeling how price changes affect demand to inform pricing decisions.",
+        "Predicting customer satisfaction from employee training hours using a fitted regression line."
+      ]
+    },
+    {
+      "heading": "Regression Diagnostics and Strength: Residuals, Assumptions, R^2, and Slope Tests",
+      "summary": "Assessing model fit and strength ensures reliable regression conclusions. Residuals, residual plots, and assumption checks (linearity, equal variance, independence, and normality of errors) help diagnose model adequacy. Model strength is summarized by R^2, and hypothesis tests on the slope (t-tests) assess whether there is evidence of a nonzero linear relationship.",
+      "keyPoints": [
+        "Residuals are observed minus predicted values; residual plots should show no systematic patterns.",
+        "Check for violations such as curvature or fan-shaped spread that indicate model issues.",
+        "R^2 represents the proportion of variability in the response explained by the model.",
+        "A t-test on the slope evaluates whether the linear relationship is statistically significant."
+      ],
+      "terms": [
+        {
+          "term": "Residual",
+          "definition": "The difference between an observed response and its predicted value from the regression model."
+        },
+        {
+          "term": "Residual plot",
+          "definition": "A plot of residuals versus fitted values (or x) used to assess model assumptions and fit."
+        },
+        {
+          "term": "Coefficient of determination (R^2)",
+          "definition": "The proportion of variation in the response variable explained by the regression model."
+        },
+        {
+          "term": "t-test for slope",
+          "definition": "A hypothesis test assessing whether the population slope is zero, indicating no linear relationship."
+        },
+        {
+          "term": "Population regression equation",
+          "definition": "The theoretical linear relationship between the mean response and the explanatory variable in the population."
+        }
+      ],
+      "examples": [
+        "An R^2 of 0.85 indicates 85% of the variability in customer satisfaction is explained by training hours.",
+        "A funnel-shaped residual plot suggests non-constant variance and potential need for remedies."
+      ]
+    },
+    {
+      "heading": "Simple Linear Regression: Parameters, Statistics, and Why We Estimate",
+      "summary": "Simple linear regression models a response as a linear function of a predictor using unknown population parameters. Because these parameters are not directly observable, we estimate them with sample statistics that vary from sample to sample. Point estimates summarize best single-value guesses, while interval estimates quantify uncertainty due to sampling variability. Recognizing the distinction between parameters and statistics is foundational to valid inference.",
+      "keyPoints": [
+        "Population parameters (beta0, beta1) describe the true line; sample statistics (b0, b1) estimate them.",
+        "Sampling variability means estimates change across samples, motivating interval estimation.",
+        "Point estimates provide a single best guess; confidence intervals provide a range of plausible values.",
+        "Inference focuses on the slope beta1 to determine and quantify a linear relationship."
+      ],
+      "terms": [
+        {
+          "term": "Simple linear regression",
+          "definition": "A statistical model expressing a response variable as a linear function of one predictor plus random error."
+        },
+        {
+          "term": "beta0 (intercept)",
+          "definition": "The population parameter representing the expected value of the response when the predictor equals zero."
+        },
+        {
+          "term": "beta1 (slope)",
+          "definition": "The population parameter representing the expected change in the response for a one-unit increase in the predictor."
+        },
+        {
+          "term": "Point estimate",
+          "definition": "A single-value statistic used to approximate an unknown parameter (e.g., b1 estimates beta1)."
+        },
+        {
+          "term": "Sampling variability",
+          "definition": "Random variation in a statistic across different random samples from the same population."
+        }
+      ],
+      "examples": [
+        "In a model predicting sales from advertising spend, beta1 is the true increase in expected sales per extra dollar of advertising, while b1 from a sample is our estimate of that increase."
+      ]
+    },
+    {
+      "heading": "Estimating the Slope: t Confidence Interval for beta1",
+      "summary": "The slope beta1 is estimated by the sample slope b1 with an associated standard error that reflects uncertainty. A t confidence interval for beta1 takes the form b1 ± t* × SE(b1), providing a range of plausible slopes at a chosen confidence level. Interpreting this interval in context describes how much the response is expected to change per unit change in the predictor. Confidence intervals guide decision-making by quantifying uncertainty, improving predictions, and mitigating risk.",
+      "keyPoints": [
+        "Use b1 and its standard error SE(b1) to form a t-based confidence interval for beta1.",
+        "The interval conveys plausible values of the true slope at a chosen confidence level (e.g., 95%).",
+        "If the interval excludes 0, it suggests evidence of a nonzero linear relationship at the corresponding alpha level.",
+        "Interpret intervals in context (units of both predictor and response)."
+      ],
+      "terms": [
+        {
+          "term": "Standard error of the slope, SE(b1)",
+          "definition": "An estimate of the standard deviation of the sampling distribution of the slope estimator b1."
+        },
+        {
+          "term": "t confidence interval for the slope",
+          "definition": "An interval estimate for beta1 computed as b1 ± t* × SE(b1), where t* is a critical value from the t distribution with n−2 degrees of freedom."
+        }
+      ],
+      "examples": [
+        "If b1 = 1.80 with SE(b1) = 0.40, a 95% confidence interval indicates the company can be 95% confident that each additional advertising dollar increases expected sales by roughly between about $1.20 and $2.50."
+      ]
+    },
+    {
+      "heading": "Testing for a Significant Linear Relationship: t Test for the Slope",
+      "summary": "A t test for the slope assesses whether the data provide evidence of a nonzero linear relationship between the predictor and response. The null hypothesis typically posits no linear effect (beta1 = 0), while the alternative posits a positive, negative, or any nonzero effect. The test statistic t = (b1 − beta1,0) / SE(b1) is compared to a t distribution with n−2 degrees of freedom to obtain a p-value. Conclusions are drawn by comparing the p-value to the significance level and are consistent with whether a corresponding confidence interval includes zero.",
+      "keyPoints": [
+        "State H0: beta1 = 0 versus an appropriate Ha (two-sided or one-sided).",
+        "Compute t = (b1 − 0) / SE(b1) and use df = n − 2 for the p-value.",
+        "Reject H0 if p-value ≤ alpha; otherwise, fail to reject.",
+        "A 95% CI that excludes 0 aligns with rejecting H0 at alpha = 0.05 in a two-sided test."
+      ],
+      "terms": [
+        {
+          "term": "t test for the slope",
+          "definition": "A hypothesis test evaluating whether the population slope beta1 differs from a hypothesized value, usually zero."
+        },
+        {
+          "term": "p-value",
+          "definition": "The probability, under the null hypothesis, of observing a test statistic as extreme as or more extreme than the one computed from the data."
+        }
+      ],
+      "examples": [
+        "With b1 = 1.80 and SE(b1) = 0.40, t = 4.5 for testing H0: beta1 = 0; a small p-value indicates strong evidence of a positive linear relationship."
+      ]
+    },
+    {
+      "heading": "Interpreting Software Output: Estimates, Uncertainty, and R^2",
+      "summary": "Statistical software reports the slope estimate, its standard error, test statistic, p-value, confidence interval, and the coefficient of determination R^2. R^2 summarizes the proportion of variability in the response explained by the linear model. Translating software results involves identifying key outputs and interpreting them in context to inform estimation, testing, and prediction. Clear communication of these metrics supports evidence-based decisions.",
+      "keyPoints": [
+        "Extract b1, SE(b1), t statistic, p-value, confidence interval, and R^2 from software.",
+        "R^2 is the proportion of variance in the response explained by the linear relationship with the predictor.",
+        "Use reported SE(b1) and critical t to construct or verify confidence intervals.",
+        "Align CI and p-value interpretations for coherent conclusions."
+      ],
+      "terms": [
+        {
+          "term": "Coefficient of determination (R^2)",
+          "definition": "A measure between 0 and 1 indicating the proportion of the total variation in the response explained by the regression model."
+        },
+        {
+          "term": "Software output translation",
+          "definition": "The process of mapping reported regression statistics (estimates, SEs, t, p-values, CIs, R^2) to inferential conclusions in context."
+        }
+      ],
+      "examples": [
+        "A software output showing b1 = 1.80, SE = 0.40, t = 4.5, p < 0.001, 95% CI [1.20, 2.50], and R^2 = 0.62 indicates a statistically significant positive trend and that 62% of response variability is explained by the model."
+      ]
+    }
+  ]
+}

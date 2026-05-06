@@ -1,0 +1,591 @@
+/* ============================================================
+   Reset & Base
+   ============================================================ */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f0ede8;
+    color: #1a1a1a;
+    line-height: 1.65;
+    font-size: 16px;
+}
+
+/* ============================================================
+   Layout
+   ============================================================ */
+.page-wrapper {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+}
+
+.page-narrow {
+    max-width: 580px;
+}
+
+/* ============================================================
+   Document Header (Study Guide)
+   ============================================================ */
+.doc-header {
+    text-align: center;
+    padding: 48px 0 40px;
+    border-bottom: 1px solid #d8d4ce;
+    margin-bottom: 40px;
+}
+
+.doc-title {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.doc-subtitle {
+    font-size: 1.05rem;
+    color: #666;
+    letter-spacing: 0.4px;
+    margin-bottom: 24px;
+}
+
+.doc-divider {
+    width: 72px;
+    height: 3px;
+    background-color: #2c4a7c;
+    margin: 0 auto;
+}
+
+/* ============================================================
+   Overview Section
+   ============================================================ */
+.doc-overview {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    padding: 28px 32px;
+    margin-bottom: 24px;
+}
+
+.doc-overview p {
+    color: #444;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+/* ============================================================
+   Document Sections
+   ============================================================ */
+.doc-section {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    padding: 32px;
+    margin-bottom: 20px;
+}
+
+.section-heading {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #2c4a7c;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e8e8e8;
+    margin-bottom: 18px;
+}
+
+.section-summary {
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 4px;
+}
+
+.subsection {
+    margin-top: 22px;
+}
+
+.subsection-heading {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+/* Key Points */
+.key-points {
+    list-style: none;
+    padding: 0;
+}
+
+.key-points li {
+    padding: 6px 0 6px 18px;
+    position: relative;
+    color: #333;
+    border-bottom: 1px solid #f2f2f2;
+    line-height: 1.55;
+}
+
+.key-points li:last-child {
+    border-bottom: none;
+}
+
+.key-points li::before {
+    content: "›";
+    position: absolute;
+    left: 0;
+    color: #2c4a7c;
+    font-weight: 700;
+    font-size: 1.1rem;
+    line-height: 1.4;
+}
+
+/* Terms */
+.terms-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.term-entry {
+    display: flex;
+    gap: 20px;
+    padding: 10px 0;
+    border-bottom: 1px solid #f2f2f2;
+    align-items: baseline;
+}
+
+.term-entry:last-child {
+    border-bottom: none;
+}
+
+.term-entry dt {
+    font-weight: 600;
+    color: #2c4a7c;
+    min-width: 160px;
+    flex-shrink: 0;
+    font-size: 0.95rem;
+}
+
+.term-entry dd {
+    color: #444;
+    font-size: 0.95rem;
+    line-height: 1.55;
+}
+
+/* Examples */
+.examples-list {
+    list-style: none;
+    padding: 0;
+}
+
+.examples-list li {
+    padding: 6px 0 6px 18px;
+    position: relative;
+    color: #555;
+    font-style: italic;
+    border-bottom: 1px solid #f2f2f2;
+    line-height: 1.55;
+}
+
+.examples-list li:last-child {
+    border-bottom: none;
+}
+
+.examples-list li::before {
+    content: "e.g.";
+    position: absolute;
+    left: 0;
+    color: #aaa;
+    font-size: 0.7rem;
+    font-style: normal;
+    top: 9px;
+}
+
+/* ============================================================
+   Quiz CTA (bottom of study guide)
+   ============================================================ */
+.quiz-cta {
+    text-align: center;
+    padding: 48px 0 16px;
+}
+
+.quiz-cta p {
+    color: #666;
+    margin-bottom: 18px;
+    font-size: 1.05rem;
+}
+
+/* ============================================================
+   Buttons
+   ============================================================ */
+.btn {
+    display: inline-block;
+    padding: 11px 30px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 3px;
+    cursor: pointer;
+    text-decoration: none;
+    border: none;
+    letter-spacing: 0.2px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    font-family: inherit;
+}
+
+.btn-primary {
+    background-color: #2c4a7c;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #243e6a;
+}
+
+.btn-secondary {
+    background-color: #e8e4de;
+    color: #2c4a7c;
+}
+
+.btn-secondary:hover {
+    background-color: #dbd6cf;
+}
+
+/* ============================================================
+   Error Box
+   ============================================================ */
+.error-box {
+    background: #fff8f8;
+    border: 1px solid #f5c6c6;
+    border-radius: 3px;
+    padding: 28px 32px;
+    text-align: center;
+    margin-top: 24px;
+}
+
+.error-box h2 {
+    color: #b83232;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.error-box p {
+    color: #7a3030;
+    line-height: 1.6;
+}
+
+.error-box code {
+    background: #fde8e8;
+    padding: 2px 7px;
+    border-radius: 3px;
+    font-size: 0.9rem;
+    color: #922;
+}
+
+/* ============================================================
+   Page Header (inner pages)
+   ============================================================ */
+.page-header {
+    margin-bottom: 32px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #d8d4ce;
+}
+
+.page-header h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.8rem;
+    color: #1a1a1a;
+    margin-top: 8px;
+}
+
+.back-link {
+    display: inline-block;
+    color: #2c4a7c;
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* ============================================================
+   Quiz Setup
+   ============================================================ */
+.setup-card {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    padding: 36px 40px;
+}
+
+.available-count {
+    color: #555;
+    margin-bottom: 28px;
+    font-size: 0.975rem;
+}
+
+.available-count strong {
+    color: #1a1a1a;
+    font-size: 1.15rem;
+}
+
+.setup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #1a1a1a;
+    font-size: 0.975rem;
+}
+
+.form-input {
+    padding: 9px 12px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 1rem;
+    max-width: 180px;
+    font-family: inherit;
+    color: #1a1a1a;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #2c4a7c;
+    box-shadow: 0 0 0 2px rgba(44, 74, 124, 0.12);
+}
+
+.form-hint {
+    font-size: 0.85rem;
+    color: #999;
+    margin-top: -4px;
+}
+
+/* ============================================================
+   Quiz Page
+   ============================================================ */
+.quiz-meta {
+    color: #888;
+    font-size: 0.9rem;
+    margin-top: 4px;
+}
+
+.question-card {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    padding: 28px 32px;
+    margin-bottom: 16px;
+}
+
+.question-number {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+.question-text {
+    font-size: 1.025rem;
+    color: #1a1a1a;
+    font-weight: 500;
+    line-height: 1.55;
+    margin-bottom: 20px;
+}
+
+.choices {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.choice-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 14px;
+    border: 1px solid #e2e2e2;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.1s ease, border-color 0.1s ease;
+}
+
+.choice-label:hover {
+    background-color: #f5f7fb;
+    border-color: #c8d4e8;
+}
+
+.choice-label input[type="radio"] {
+    margin-top: 2px;
+    flex-shrink: 0;
+    accent-color: #2c4a7c;
+}
+
+.choice-text {
+    color: #333;
+    line-height: 1.5;
+    font-size: 0.975rem;
+}
+
+.form-actions {
+    text-align: center;
+    padding: 32px 0 8px;
+}
+
+/* ============================================================
+   Results Page
+   ============================================================ */
+.results-summary {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    padding: 40px 32px;
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.score-fraction {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: #2c4a7c;
+    line-height: 1;
+    margin-bottom: 6px;
+}
+
+.score-percent {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 4px;
+}
+
+.score-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #aaa;
+    margin-top: 2px;
+}
+
+.results-actions {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    margin-top: 28px;
+}
+
+.results-review-heading {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.2rem;
+    color: #1a1a1a;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #d8d4ce;
+}
+
+.result-card {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-left-width: 4px;
+    border-radius: 3px;
+    padding: 22px 28px;
+    margin-bottom: 14px;
+}
+
+.result-card.correct {
+    border-left-color: #3a8a5a;
+}
+
+.result-card.incorrect {
+    border-left-color: #c94040;
+}
+
+.result-status-tag {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.result-card.correct .result-status-tag {
+    color: #3a8a5a;
+}
+
+.result-card.incorrect .result-status-tag {
+    color: #c94040;
+}
+
+.result-question {
+    font-size: 0.975rem;
+    font-weight: 500;
+    color: #1a1a1a;
+    line-height: 1.55;
+    margin-bottom: 14px;
+}
+
+.result-answer-row {
+    display: flex;
+    gap: 10px;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    align-items: baseline;
+}
+
+.result-label {
+    font-weight: 600;
+    color: #777;
+    min-width: 110px;
+    flex-shrink: 0;
+}
+
+.answer-correct {
+    color: #2e7a4e;
+    font-weight: 500;
+}
+
+.answer-wrong {
+    color: #b83232;
+    text-decoration: line-through;
+}
+
+.answer-skipped {
+    color: #999;
+    font-style: italic;
+}
+
+.result-explanation {
+    margin-top: 14px;
+    font-size: 0.875rem;
+    color: #555;
+    background: #f8f7f5;
+    border: 1px solid #e8e4de;
+    padding: 10px 14px;
+    border-radius: 3px;
+    line-height: 1.55;
+}
+
+.result-explanation strong {
+    color: #444;
+    font-weight: 600;
+}
+
+.result-source-topic {
+    font-size: 0.78rem;
+    color: #aaa;
+    margin-top: 8px;
+}

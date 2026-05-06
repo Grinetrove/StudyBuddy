@@ -1,0 +1,1306 @@
+{
+  "questions": [
+    {
+      "question": "Which scenario best illustrates a misuse of statistics in a business report?",
+      "choices": [
+        "Highlighting only the weeks with highest sales while ignoring weeks with declines",
+        "Showing both mean and median to describe a skewed distribution",
+        "Reporting confidence intervals along with point estimates",
+        "Using software to generate reproducible visualizations"
+      ],
+      "correctAnswer": "Highlighting only the weeks with highest sales while ignoring weeks with declines",
+      "explanation": "Cherry-picking favorable data while ignoring contrary evidence is a classic misuse of statistics.",
+      "sourceTopic": "Course Overview and Learning Outcomes",
+      "id": 1
+    },
+    {
+      "question": "When communicating results to a non-statistical audience, which approach is most appropriate?",
+      "choices": [
+        "Use plain language and clear visuals to explain key findings and implications",
+        "Focus on statistical jargon and formula derivations",
+        "Provide only raw data tables without interpretation",
+        "Exclude limitations to avoid confusion"
+      ],
+      "correctAnswer": "Use plain language and clear visuals to explain key findings and implications",
+      "explanation": "The course emphasizes interpreting analysis and communicating results clearly to non-specialists.",
+      "sourceTopic": "Course Overview and Learning Outcomes",
+      "id": 2
+    },
+    {
+      "question": "Which of the following is a categorical variable?",
+      "choices": [
+        "Department (Sales, HR, IT)",
+        "Annual income in dollars",
+        "Time to deliver in minutes",
+        "Number of items sold"
+      ],
+      "correctAnswer": "Department (Sales, HR, IT)",
+      "explanation": "Department assigns individuals to groups; it is not numeric with meaningful arithmetic.",
+      "sourceTopic": "Data Types and Descriptive Statistics",
+      "id": 3
+    },
+    {
+      "question": "Which display is most appropriate for summarizing a single categorical variable?",
+      "choices": [
+        "Bar chart showing counts or percentages",
+        "Histogram with equal-width bins",
+        "Scatterplot with a regression line",
+        "Time series line chart"
+      ],
+      "correctAnswer": "Bar chart showing counts or percentages",
+      "explanation": "Bar charts summarize categorical distributions via counts or proportions.",
+      "sourceTopic": "Data Types and Descriptive Statistics",
+      "id": 4
+    },
+    {
+      "question": "Which display is most appropriate for visualizing the distribution of a single quantitative variable?",
+      "choices": [
+        "Histogram",
+        "Pie chart",
+        "Stacked bar chart",
+        "Contingency table"
+      ],
+      "correctAnswer": "Histogram",
+      "explanation": "Histograms are designed for quantitative variables using bins to show distribution shape.",
+      "sourceTopic": "Data Types and Descriptive Statistics",
+      "id": 5
+    },
+    {
+      "question": "The sample proportion is defined as:",
+      "choices": [
+        "Number in the category divided by the total sample size",
+        "Sum of all values divided by the sample size",
+        "Middle value of the ordered data",
+        "Range divided by two"
+      ],
+      "correctAnswer": "Number in the category divided by the total sample size",
+      "explanation": "A sample proportion is the fraction of observations in a specified category.",
+      "sourceTopic": "Data Types and Descriptive Statistics",
+      "id": 6
+    },
+    {
+      "question": "Which measure of center is more robust to outliers and skewness?",
+      "choices": [
+        "Median",
+        "Mean",
+        "Standard deviation",
+        "Variance"
+      ],
+      "correctAnswer": "Median",
+      "explanation": "The median resists the influence of extreme values better than the mean.",
+      "sourceTopic": "Data Types and Descriptive Statistics",
+      "id": 7
+    },
+    {
+      "question": "In a right-skewed distribution with a high outlier, what typically happens to the mean?",
+      "choices": [
+        "It is pulled to the right, becoming larger than the median",
+        "It is pulled to the left, becoming smaller than the median",
+        "It remains unchanged",
+        "It becomes equal to the minimum value"
+      ],
+      "correctAnswer": "It is pulled to the right, becoming larger than the median",
+      "explanation": "High (right-tail) outliers increase the mean more than the median.",
+      "sourceTopic": "Data Types and Descriptive Statistics",
+      "id": 8
+    },
+    {
+      "question": "How do outliers typically affect the sample standard deviation?",
+      "choices": [
+        "They increase it by inflating the average distance from the mean",
+        "They decrease it by centering the distribution",
+        "They have no effect on it",
+        "They always make it equal to the variance"
+      ],
+      "correctAnswer": "They increase it by inflating the average distance from the mean",
+      "explanation": "Standard deviation is sensitive to extreme values, which increase spread.",
+      "sourceTopic": "Data Types and Descriptive Statistics",
+      "id": 9
+    },
+    {
+      "question": "Which feature is directly visible in a boxplot?",
+      "choices": [
+        "Median and interquartile range",
+        "Exact sample mean",
+        "Exact standard deviation",
+        "Number of modes"
+      ],
+      "correctAnswer": "Median and interquartile range",
+      "explanation": "Boxplots display the median and the box spans the IQR (Q1 to Q3).",
+      "sourceTopic": "Data Types and Descriptive Statistics",
+      "id": 10
+    },
+    {
+      "question": "Which probability rule is always true for any event A?",
+      "choices": [
+        "P(A^c) = 1 − P(A)",
+        "P(A ∪ A) = 0",
+        "P(A ∩ A^c) = P(A)",
+        "P(A) + P(A^c) = 0"
+      ],
+      "correctAnswer": "P(A^c) = 1 − P(A)",
+      "explanation": "An event and its complement partition the sample space, so their probabilities sum to 1.",
+      "sourceTopic": "Probability Foundations",
+      "id": 11
+    },
+    {
+      "question": "If A and B are any two events, which formula correctly computes P(A ∪ B)?",
+      "choices": [
+        "P(A) + P(B) − P(A ∩ B)",
+        "P(A)P(B)",
+        "P(A|B) + P(B|A)",
+        "1 − P(A^c ∩ B^c) − P(A ∩ B)"
+      ],
+      "correctAnswer": "P(A) + P(B) − P(A ∩ B)",
+      "explanation": "The addition rule accounts for double-counting the intersection.",
+      "sourceTopic": "Probability Foundations",
+      "id": 12
+    },
+    {
+      "question": "Which statement is true for mutually exclusive events A and B?",
+      "choices": [
+        "P(A ∩ B) = 0",
+        "P(A|B) = P(A)",
+        "P(A ∩ B) = P(A)P(B)",
+        "P(A) + P(B) = 1 always"
+      ],
+      "correctAnswer": "P(A ∩ B) = 0",
+      "explanation": "Mutually exclusive events cannot occur together, so their intersection has probability zero.",
+      "sourceTopic": "Probability Foundations",
+      "id": 13
+    },
+    {
+      "question": "What does the Law of Large Numbers imply about repeated trials of a random process?",
+      "choices": [
+        "The sample proportion approaches the true probability as the number of trials increases",
+        "Outcomes become perfectly predictable after many trials",
+        "The sample mean equals the population mean in every small sample",
+        "Probabilities change over time to match observed frequencies"
+      ],
+      "correctAnswer": "The sample proportion approaches the true probability as the number of trials increases",
+      "explanation": "Long-run relative frequencies converge to the true underlying probability.",
+      "sourceTopic": "Probability Foundations",
+      "id": 14
+    },
+    {
+      "question": "Which is a discrete random variable in a business setting?",
+      "choices": [
+        "Number of defective items in a batch",
+        "Time to resolve a support ticket (minutes)",
+        "Daily average temperature (°F)",
+        "Employee height (inches)"
+      ],
+      "correctAnswer": "Number of defective items in a batch",
+      "explanation": "Counts are discrete; time, temperature, and height are measured on continuous scales.",
+      "sourceTopic": "Random Variables and the Normal Distribution",
+      "id": 15
+    },
+    {
+      "question": "In a joint probability table for variables A and B, which describes a marginal probability?",
+      "choices": [
+        "The sum of joint probabilities across a row or column for one variable",
+        "The probability in a single interior cell",
+        "The probability of A given B",
+        "The probability of A and B not occurring"
+      ],
+      "correctAnswer": "The sum of joint probabilities across a row or column for one variable",
+      "explanation": "Marginals are totals over the other variable, obtained by summing joint cells.",
+      "sourceTopic": "Conditional Probability and Independence",
+      "id": 16
+    },
+    {
+      "question": "Which formula correctly computes a conditional probability?",
+      "choices": [
+        "P(A|B) = P(A ∩ B) / P(B)",
+        "P(A|B) = P(A)P(B)",
+        "P(A|B) = 1 − P(B|A)",
+        "P(A|B) = P(A) + P(B) − P(A ∩ B)"
+      ],
+      "correctAnswer": "P(A|B) = P(A ∩ B) / P(B)",
+      "explanation": "By definition, conditional probability is joint probability divided by the conditioning event's probability.",
+      "sourceTopic": "Conditional Probability and Independence",
+      "id": 17
+    },
+    {
+      "question": "Which condition indicates that events A and B are independent?",
+      "choices": [
+        "P(A|B) = P(A)",
+        "P(A ∩ B) = 0",
+        "P(A) + P(B) = 1",
+        "P(A^c) = P(B)"
+      ],
+      "correctAnswer": "P(A|B) = P(A)",
+      "explanation": "Independence means knowing B does not change the probability of A; equivalently, P(A ∩ B) = P(A)P(B).",
+      "sourceTopic": "Conditional Probability and Independence",
+      "id": 18
+    },
+    {
+      "question": "What is a primary use of a tree diagram in probability?",
+      "choices": [
+        "Organizing sequential events and their conditional probabilities",
+        "Summarizing a single categorical variable",
+        "Estimating the mean and median",
+        "Displaying the five-number summary"
+      ],
+      "correctAnswer": "Organizing sequential events and their conditional probabilities",
+      "explanation": "Tree diagrams map branches of events and associated conditional probabilities across stages.",
+      "sourceTopic": "Conditional Probability and Independence",
+      "id": 19
+    },
+    {
+      "question": "Which statement about the normal distribution is true?",
+      "choices": [
+        "It is symmetric and bell-shaped with mean equal to median",
+        "It is always skewed to the right",
+        "Its probabilities are computed by counting outcomes",
+        "Its shape depends only on the median"
+      ],
+      "correctAnswer": "It is symmetric and bell-shaped with mean equal to median",
+      "explanation": "The normal distribution is symmetric; for a normal, mean = median = mode.",
+      "sourceTopic": "Random Variables and the Normal Distribution",
+      "id": 20
+    },
+    {
+      "question": "Which of the following is a discrete random variable?",
+      "choices": [
+        "Number of customer complaints in a week",
+        "Temperature at noon",
+        "Time to complete a checkout",
+        "Revenue per day (in dollars and cents)"
+      ],
+      "correctAnswer": "Number of customer complaints in a week",
+      "explanation": "Counts such as the number of complaints take integer values and are modeled as discrete random variables.",
+      "sourceTopic": "Random Variables and Probability Distributions",
+      "id": 21
+    },
+    {
+      "question": "Which condition must a valid discrete probability distribution satisfy?",
+      "choices": [
+        "All probabilities sum to 1 and each probability is between 0 and 1",
+        "The mean equals zero",
+        "Probabilities can be negative if balanced by positives",
+        "All outcomes must be equally likely"
+      ],
+      "correctAnswer": "All probabilities sum to 1 and each probability is between 0 and 1",
+      "explanation": "A valid PMF requires nonnegative probabilities that sum to one over all possible values.",
+      "sourceTopic": "Random Variables and Probability Distributions",
+      "id": 22
+    },
+    {
+      "question": "According to the empirical rule for normal distributions, approximately what percent of observations lie within two standard deviations of the mean?",
+      "choices": [
+        "95%",
+        "68%",
+        "99.7%",
+        "50%"
+      ],
+      "correctAnswer": "95%",
+      "explanation": "The empirical rule states roughly 68%, 95%, and 99.7% fall within 1, 2, and 3 standard deviations, respectively.",
+      "sourceTopic": "The Normal Distribution and Z-Scores",
+      "id": 23
+    },
+    {
+      "question": "What are the parameters of the standard normal distribution?",
+      "choices": [
+        "Mean 0 and standard deviation 1",
+        "Mean 1 and standard deviation 0",
+        "Mean μ and standard deviation σ",
+        "Mean 0 and variance 0"
+      ],
+      "correctAnswer": "Mean 0 and standard deviation 1",
+      "explanation": "By definition, the standard normal Z has mean 0 and standard deviation 1.",
+      "sourceTopic": "The Normal Distribution and Z-Scores",
+      "id": 24
+    },
+    {
+      "question": "A normally distributed variable has μ = 70 and σ = 10. What is the z-score of x = 85?",
+      "choices": [
+        "1.5",
+        "−1.5",
+        "0.85",
+        "15"
+      ],
+      "correctAnswer": "1.5",
+      "explanation": "z = (85 − 70) / 10 = 1.5.",
+      "sourceTopic": "The Normal Distribution and Z-Scores",
+      "id": 25
+    },
+    {
+      "question": "To find P(X ≤ x0) for X ~ Normal(μ, σ), which step is essential when using standard normal tables?",
+      "choices": [
+        "Compute z = (x0 − μ)/σ and use the Z table",
+        "Square x0 and look up x0^2",
+        "Use the sample standard deviation instead of σ",
+        "Double the percentile to get a two-sided value"
+      ],
+      "correctAnswer": "Compute z = (x0 − μ)/σ and use the Z table",
+      "explanation": "Standardization to z places the value on the standard normal scale used by tables.",
+      "sourceTopic": "The Normal Distribution and Z-Scores",
+      "id": 26
+    },
+    {
+      "question": "Which statement correctly pairs a population quantity with its sample counterpart?",
+      "choices": [
+        "μ is a parameter; x̄ is a statistic",
+        "x̄ is a parameter; μ is a statistic",
+        "p̂ is a parameter; p is a statistic",
+        "σ is a statistic; s is a parameter"
+      ],
+      "correctAnswer": "μ is a parameter; x̄ is a statistic",
+      "explanation": "Parameters (e.g., μ) describe populations; statistics (e.g., x̄) summarize samples.",
+      "sourceTopic": "Sampling and Bias: Collecting Data Properly",
+      "id": 27
+    },
+    {
+      "question": "A company divides customers into loyalty tiers and randomly samples from each tier in proportion to its size. What sampling method is this?",
+      "choices": [
+        "Stratified sampling",
+        "Simple random sampling",
+        "Systematic sampling",
+        "Convenience sampling"
+      ],
+      "correctAnswer": "Stratified sampling",
+      "explanation": "Stratified sampling samples within homogeneous groups (strata), often proportionally.",
+      "sourceTopic": "Sampling and Bias: Collecting Data Properly",
+      "id": 28
+    },
+    {
+      "question": "Which scenario most likely introduces sampling bias?",
+      "choices": [
+        "An online survey that only includes people who choose to respond",
+        "A simple random sample drawn from a complete customer list",
+        "A systematic sample selecting every 20th visitor after a random start",
+        "A stratified sample proportional to age groups"
+      ],
+      "correctAnswer": "An online survey that only includes people who choose to respond",
+      "explanation": "Voluntary response samples overrepresent strong opinions and are typically biased.",
+      "sourceTopic": "Sampling and Bias: Collecting Data Properly",
+      "id": 29
+    },
+    {
+      "question": "Under which condition is the sampling distribution of the sample mean approximately normal?",
+      "choices": [
+        "When the sample size is large or the population is normal",
+        "Only when the population is uniform",
+        "Only when σ is unknown",
+        "Whenever the sample mean equals the population mean"
+      ],
+      "correctAnswer": "When the sample size is large or the population is normal",
+      "explanation": "By the CLT, x̄ is approximately normal for large n; it is exactly normal if the population is normal.",
+      "sourceTopic": "Sampling Distributions and the Central Limit Theorem",
+      "id": 30
+    },
+    {
+      "question": "For a population with standard deviation σ, what is the standard error of the sample mean x̄ based on samples of size n?",
+      "choices": [
+        "σ/√n",
+        "σ",
+        "σ^2/n",
+        "√(σ/n)"
+      ],
+      "correctAnswer": "σ/√n",
+      "explanation": "The standard deviation of the sampling distribution of x̄ is σ/√n when σ is known.",
+      "sourceTopic": "Sampling Distributions and the Central Limit Theorem",
+      "id": 31
+    },
+    {
+      "question": "Suppose x̄ = 50, σ = 8, n = 64. What is the 95% confidence interval for μ?",
+      "choices": [
+        "(48.04, 51.96)",
+        "(49.02, 50.98)",
+        "(47.00, 53.00)",
+        "(50.00, 58.00)"
+      ],
+      "correctAnswer": "(48.04, 51.96)",
+      "explanation": "SE = 8/√64 = 1; CI = 50 ± 1.96×1 = (48.04, 51.96).",
+      "sourceTopic": "Confidence Intervals for a Mean (Sigma Known) and Proportions",
+      "id": 32
+    },
+    {
+      "question": "Which is the correct interpretation of a 95% confidence interval for a mean?",
+      "choices": [
+        "If we repeated the procedure many times, 95% of such intervals would contain the true mean",
+        "There is a 95% chance the true mean equals the interval midpoint",
+        "The probability the true mean lies in this specific interval is 95%",
+        "95% of the population values lie within the interval"
+      ],
+      "correctAnswer": "If we repeated the procedure many times, 95% of such intervals would contain the true mean",
+      "explanation": "Confidence is a long-run coverage property of the interval-generating procedure.",
+      "sourceTopic": "Point and Interval Estimation",
+      "id": 33
+    },
+    {
+      "question": "What sample size is needed to estimate a mean within E = 2 units at 95% confidence if σ = 10?",
+      "choices": [
+        "97",
+        "96",
+        "100",
+        "49"
+      ],
+      "correctAnswer": "97",
+      "explanation": "n = (z*σ/E)^2 = (1.96×10/2)^2 = 96.04, so round up to 97.",
+      "sourceTopic": "Confidence Intervals for a Mean (Sigma Known) and Proportions",
+      "id": 34
+    },
+    {
+      "question": "When is a z-based confidence interval for a single proportion appropriate?",
+      "choices": [
+        "For binary data with large samples satisfying np̂ ≥ 10 and n(1−p̂) ≥ 10",
+        "Only when the data are normally distributed",
+        "Only when the population size is small",
+        "When σ is known for the binary outcome"
+      ],
+      "correctAnswer": "For binary data with large samples satisfying np̂ ≥ 10 and n(1−p̂) ≥ 10",
+      "explanation": "The normal approximation for p̂ requires sufficiently large counts of successes and failures.",
+      "sourceTopic": "Confidence Intervals for a Mean (Sigma Known) and Proportions",
+      "id": 35
+    },
+    {
+      "question": "In hypothesis testing, which decision rule is correct for significance level α?",
+      "choices": [
+        "Reject H0 if p-value ≤ α",
+        "Reject H0 if p-value ≥ α",
+        "Reject H0 only if the sample size is large",
+        "Reject H0 if the confidence interval includes the null value"
+      ],
+      "correctAnswer": "Reject H0 if p-value ≤ α",
+      "explanation": "A p-value at or below α indicates sufficient evidence against H0.",
+      "sourceTopic": "Hypothesis Testing Basics",
+      "id": 36
+    },
+    {
+      "question": "Which statement best describes the primary purpose of hypothesis testing in business decision-making?",
+      "choices": [
+        "To evaluate whether observed changes are likely due to chance or reflect real effects.",
+        "To describe the entire population without sampling.",
+        "To compute exact costs with no uncertainty.",
+        "To replace managerial judgment with automated rules."
+      ],
+      "correctAnswer": "To evaluate whether observed changes are likely due to chance or reflect real effects.",
+      "explanation": "Hypothesis testing quantifies evidence against a benchmark to decide if observed differences are likely real or just random variation.",
+      "sourceTopic": "Foundations of Hypothesis Testing in Business",
+      "id": 37
+    },
+    {
+      "question": "A manager asks: \"Has the new checkout process reduced the mean wait time below 4 minutes?\" What is the appropriate pair of hypotheses?",
+      "choices": [
+        "H0: μ = 4; Ha: μ < 4",
+        "H0: μ < 4; Ha: μ = 4",
+        "H0: μ = 4; Ha: μ ≠ 4",
+        "H0: μ = 4; Ha: μ > 4"
+      ],
+      "correctAnswer": "H0: μ = 4; Ha: μ < 4",
+      "explanation": "The question asks if the mean is lower than 4, which is a lower one-sided alternative; the null sets the benchmark equality.",
+      "sourceTopic": "Foundations of Hypothesis Testing in Business",
+      "id": 38
+    },
+    {
+      "question": "Which scenario most clearly warrants an upper one-sided alternative hypothesis?",
+      "choices": [
+        "Testing whether click-through rate exceeds 3%.",
+        "Testing whether click-through rate differs from 3%.",
+        "Testing whether click-through rate is less than 3%.",
+        "Testing whether click-through rate changed from last year without direction."
+      ],
+      "correctAnswer": "Testing whether click-through rate exceeds 3%.",
+      "explanation": "An upper one-sided test targets evidence that the parameter is greater than a benchmark.",
+      "sourceTopic": "Estimating and Testing a Population Proportion",
+      "id": 39
+    },
+    {
+      "question": "Conceptually, what does a test statistic measure?",
+      "choices": [
+        "How far the sample result is from the null expectation in standard error units.",
+        "The size of the population regardless of sampling.",
+        "The manager’s tolerance for risk.",
+        "The p-value directly."
+      ],
+      "correctAnswer": "How far the sample result is from the null expectation in standard error units.",
+      "explanation": "A test statistic standardizes the discrepancy between data and the null, enabling p-value computation.",
+      "sourceTopic": "Test Statistics, P-values, and Significance",
+      "id": 40
+    },
+    {
+      "question": "What is the correct interpretation of a p-value?",
+      "choices": [
+        "The probability of observing a result as extreme as the sample, assuming the null hypothesis is true.",
+        "The probability that the null hypothesis is true.",
+        "The probability that the alternative hypothesis is true.",
+        "The long-run error rate of the test under any hypothesis."
+      ],
+      "correctAnswer": "The probability of observing a result as extreme as the sample, assuming the null hypothesis is true.",
+      "explanation": "By definition, the p-value conditions on the null being true and quantifies extremeness of the observed result.",
+      "sourceTopic": "Test Statistics, P-values, and Significance",
+      "id": 41
+    },
+    {
+      "question": "If the p-value is 0.03 and the significance level is 0.05, what is the appropriate decision?",
+      "choices": [
+        "Reject H0; the data provide evidence for Ha.",
+        "Fail to reject H0; there is insufficient evidence for Ha.",
+        "Accept H0; it is proven true.",
+        "Increase alpha until the result becomes significant."
+      ],
+      "correctAnswer": "Reject H0; the data provide evidence for Ha.",
+      "explanation": "Since the p-value is less than alpha, the result is statistically significant against the null.",
+      "sourceTopic": "Test Statistics, P-values, and Significance",
+      "id": 42
+    },
+    {
+      "question": "Which situation is best analyzed using a two-sample t test?",
+      "choices": [
+        "Comparing average engagement between Marketing Campaign A and Campaign B.",
+        "Testing whether a single product’s average delivery time is below a 2-day target.",
+        "Estimating the proportion of customers who recommend a product.",
+        "Comparing a sample mean to a known target when the population standard deviation is known."
+      ],
+      "correctAnswer": "Comparing average engagement between Marketing Campaign A and Campaign B.",
+      "explanation": "A two-sample t test compares means from two independent groups, such as two marketing campaigns.",
+      "sourceTopic": "Comparing Two Groups: Two Means and Proportions",
+      "id": 43
+    },
+    {
+      "question": "Why is it recommended to frame conclusions in terms of the alternative hypothesis?",
+      "choices": [
+        "It directly communicates the substantive claim stakeholders care about.",
+        "It reduces the p-value and increases significance.",
+        "It avoids stating a decision about the null hypothesis.",
+        "It eliminates the need to report context."
+      ],
+      "correctAnswer": "It directly communicates the substantive claim stakeholders care about.",
+      "explanation": "Stating results in terms of the alternative makes the takeaway intuitive and action-oriented.",
+      "sourceTopic": "Communicating Hypothesis Test Conclusions",
+      "id": 44
+    },
+    {
+      "question": "Which is NOT typically part of a four-part hypothesis test conclusion?",
+      "choices": [
+        "A detailed derivation of the test statistic formula.",
+        "A decision with reference to alpha and the p-value.",
+        "A practical interpretation in the problem’s context.",
+        "A clear statement of the claim being tested."
+      ],
+      "correctAnswer": "A detailed derivation of the test statistic formula.",
+      "explanation": "Conclusions should be concise, contextual, and decision-focused, not formula derivations.",
+      "sourceTopic": "Communicating Hypothesis Test Conclusions",
+      "id": 45
+    },
+    {
+      "question": "Which description matches a Type I error?",
+      "choices": [
+        "Rejecting a true null hypothesis.",
+        "Failing to reject a false null hypothesis.",
+        "Finding a practically large effect that is not statistically significant.",
+        "Using a t test when a z test is required."
+      ],
+      "correctAnswer": "Rejecting a true null hypothesis.",
+      "explanation": "A Type I error is a false positive, controlled by the significance level alpha.",
+      "sourceTopic": "Errors and Limitations in Hypothesis Testing",
+      "id": 46
+    },
+    {
+      "question": "Increasing the sample size generally has which effect, all else equal?",
+      "choices": [
+        "Decreases Type II error and increases power.",
+        "Automatically increases the Type I error rate.",
+        "Makes practical significance more likely regardless of effect size.",
+        "Eliminates the need to check assumptions."
+      ],
+      "correctAnswer": "Decreases Type II error and increases power.",
+      "explanation": "Larger samples reduce standard errors, making it easier to detect true effects.",
+      "sourceTopic": "Errors and Limitations in Hypothesis Testing",
+      "id": 47
+    },
+    {
+      "question": "Which statement about statistical versus practical significance is accurate?",
+      "choices": [
+        "A very small effect can be statistically significant with a large sample but still lack practical importance.",
+        "If a result is statistically significant, it is always practically important.",
+        "Practical significance is determined solely by the p-value.",
+        "Practical and statistical significance are identical concepts."
+      ],
+      "correctAnswer": "A very small effect can be statistically significant with a large sample but still lack practical importance.",
+      "explanation": "Large samples can detect tiny effects that may not matter for decisions.",
+      "sourceTopic": "Errors and Limitations in Hypothesis Testing",
+      "id": 48
+    },
+    {
+      "question": "How does a two-sided hypothesis test at alpha = 0.05 relate to a 95% confidence interval?",
+      "choices": [
+        "Reject H0 if the hypothesized value is not contained in the 95% confidence interval.",
+        "Reject H0 if the hypothesized value is contained in the 95% confidence interval.",
+        "Fail to reject H0 if the p-value is greater than 0.95.",
+        "There is no general relationship between two-sided tests and confidence intervals."
+      ],
+      "correctAnswer": "Reject H0 if the hypothesized value is not contained in the 95% confidence interval.",
+      "explanation": "For two-sided tests, exclusion from the corresponding confidence interval implies significance at the same alpha.",
+      "sourceTopic": "Errors and Limitations in Hypothesis Testing",
+      "id": 49
+    },
+    {
+      "question": "In a poll of 600 voters, 54% favor a bond measure. Which identification is correct?",
+      "choices": [
+        "p is the true population proportion who favor the measure; p-hat = 0.54 is the sample estimate.",
+        "p = 0.54 is the population proportion; p-hat is unknown and equals the sample size.",
+        "p is the sample proportion; p-hat is the population proportion.",
+        "Both p and p-hat equal 0.54 if the sample is random."
+      ],
+      "correctAnswer": "p is the true population proportion who favor the measure; p-hat = 0.54 is the sample estimate.",
+      "explanation": "p denotes the unknown population parameter; p-hat is computed from the sample (0.54 here).",
+      "sourceTopic": "Inference for a Population Proportion",
+      "id": 50
+    },
+    {
+      "question": "Under the Central Limit Theorem for a sample proportion, when is the sampling distribution of p-hat approximately normal?",
+      "choices": [
+        "When the sample size is large enough that both np and n(1 − p) are not too small.",
+        "Only when the sample consists entirely of successes.",
+        "Only when the population proportion equals 0.50.",
+        "When the sample is not random."
+      ],
+      "correctAnswer": "When the sample size is large enough that both np and n(1 − p) are not too small.",
+      "explanation": "Sufficient expected counts of successes and failures support the normal approximation for p-hat.",
+      "sourceTopic": "Inference for a Population Proportion",
+      "id": 51
+    },
+    {
+      "question": "When should you use a one-sample t test rather than a z test for a mean?",
+      "choices": [
+        "When the population standard deviation is unknown and the sample size is small to moderate.",
+        "When the population is normal and the population standard deviation is known.",
+        "When testing a single population proportion.",
+        "When the sample size is extremely large and the population standard deviation is known."
+      ],
+      "correctAnswer": "When the population standard deviation is unknown and the sample size is small to moderate.",
+      "explanation": "The t test is designed for inference about a mean when sigma is unknown, especially with limited sample sizes.",
+      "sourceTopic": "One-Sample t Procedures for a Mean",
+      "id": 52
+    },
+    {
+      "question": "A company measures the same employees’ productivity before and after a training program. Which procedure is most appropriate to test for a change?",
+      "choices": [
+        "Two-sample t test for independent means",
+        "Matched pairs t test",
+        "Two-proportion z test",
+        "Chi-square test of independence"
+      ],
+      "correctAnswer": "Matched pairs t test",
+      "explanation": "Before–after on the same units creates dependent pairs; analyze the differences with a matched pairs t test.",
+      "sourceTopic": "Comparing Dependent Samples: Matched Pairs t Procedures",
+      "id": 53
+    },
+    {
+      "question": "Which graph is specifically recommended for visually comparing a quantitative variable across two groups?",
+      "choices": [
+        "Pie chart",
+        "Scatterplot",
+        "Side-by-side boxplot",
+        "Time series plot"
+      ],
+      "correctAnswer": "Side-by-side boxplot",
+      "explanation": "Side-by-side boxplots highlight group medians, spreads, and outliers for a quantitative variable by group.",
+      "sourceTopic": "Comparing Two Independent Means: Two-Sample t Procedures",
+      "id": 54
+    },
+    {
+      "question": "Which is NOT a required condition for the Welch two-sample t procedure?",
+      "choices": [
+        "Independent samples within and between groups",
+        "Roughly normal distributions or large samples",
+        "Equal population variances",
+        "Random sampling or random assignment"
+      ],
+      "correctAnswer": "Equal population variances",
+      "explanation": "Welch’s t does not assume equal variances; it adjusts degrees of freedom via the Satterthwaite approximation.",
+      "sourceTopic": "Comparing Two Independent Means: Two-Sample t Procedures",
+      "id": 55
+    },
+    {
+      "question": "The Satterthwaite degrees of freedom are used to:",
+      "choices": [
+        "Compute df for a chi-square goodness-of-fit test",
+        "Approximate df in a two-sample t test without assuming equal variances",
+        "Determine df for a pooled two-sample t test with equal variances",
+        "Set df = n − 1 in matched pairs t"
+      ],
+      "correctAnswer": "Approximate df in a two-sample t test without assuming equal variances",
+      "explanation": "Satterthwaite’s formula provides an approximate df for Welch’s unequal-variance two-sample t procedures.",
+      "sourceTopic": "Comparing Two Independent Means: Two-Sample t Procedures",
+      "id": 56
+    },
+    {
+      "question": "In a matched pairs analysis, the primary parameter of interest is:",
+      "choices": [
+        "μ1 − μ2",
+        "p1 − p2",
+        "μd, the mean of paired differences",
+        "ρ, the correlation between pairs"
+      ],
+      "correctAnswer": "μd, the mean of paired differences",
+      "explanation": "Matched pairs condense to one sample of differences, targeting the population mean difference μd.",
+      "sourceTopic": "Comparing Dependent Samples: Matched Pairs t Procedures",
+      "id": 57
+    },
+    {
+      "question": "When conducting a hypothesis test for two proportions with H0: p1 = p2, how should the standard error be estimated?",
+      "choices": [
+        "Never pool; use separate sample proportions",
+        "Always pool, regardless of H0",
+        "Pool using the combined proportion across both samples",
+        "Pool only if sample sizes are equal"
+      ],
+      "correctAnswer": "Pool using the combined proportion across both samples",
+      "explanation": "Under H0: p1 = p2, the pooled estimate improves the standard error for the z test.",
+      "sourceTopic": "Comparing Two Proportions: Two-Proportion z Procedures",
+      "id": 58
+    },
+    {
+      "question": "Which condition justifies the normal approximation for the two-proportion z test?",
+      "choices": [
+        "Individual data are approximately normal",
+        "Each group has at least 5 observations total",
+        "Using the pooled p̂, both expected successes and failures are at least 10 in each group",
+        "The two samples have equal sizes"
+      ],
+      "correctAnswer": "Using the pooled p̂, both expected successes and failures are at least 10 in each group",
+      "explanation": "The success–failure condition ensures adequate normal approximation for the z test under H0.",
+      "sourceTopic": "Comparing Two Proportions: Two-Proportion z Procedures",
+      "id": 59
+    },
+    {
+      "question": "A company wants to see if the current distribution of work arrangement preferences differs from last year’s claimed distribution. Which test is appropriate?",
+      "choices": [
+        "Chi-square goodness-of-fit test",
+        "Chi-square test of independence",
+        "Two-proportion z test",
+        "Two-sample t test"
+      ],
+      "correctAnswer": "Chi-square goodness-of-fit test",
+      "explanation": "Goodness-of-fit compares an observed distribution to a specified (claimed) categorical distribution.",
+      "sourceTopic": "Chi-Square Goodness-of-Fit: Comparing One Categorical Distribution to a Claim",
+      "id": 60
+    },
+    {
+      "question": "What is the formula for the chi-square test statistic used with counts?",
+      "choices": [
+        "Σ (O − E) / E",
+        "Σ (O − E)²",
+        "Σ (O − E)² / E",
+        "Σ (E − O)² / O"
+      ],
+      "correctAnswer": "Σ (O − E)² / E",
+      "explanation": "The chi-square statistic sums the squared deviations of observed from expected counts, scaled by expected counts.",
+      "sourceTopic": "Chi-Square Goodness-of-Fit: Comparing One Categorical Distribution to a Claim",
+      "id": 61
+    },
+    {
+      "question": "In a chi-square test of equal proportions with r groups and c categories, the degrees of freedom are:",
+      "choices": [
+        "r + c − 2",
+        [
+          "r × c"
+        ],
+        "r × c − 1",
+        "(r − 1)(c − 1)"
+      ],
+      "correctAnswer": "(r − 1)(c − 1)",
+      "explanation": "Both the homogeneity and independence chi-square tests use df = (r − 1)(c − 1).",
+      "sourceTopic": "Chi-Square Test of Equal Proportions (Homogeneity): Comparing 3+ Groups",
+      "id": 62
+    },
+    {
+      "question": "For chi-square tests, the p-value is computed from which tail of the chi-square distribution?",
+      "choices": [
+        "Left tail only",
+        "Right tail only",
+        "Both tails (two-tailed)",
+        "Depends on the alternative hypothesis"
+      ],
+      "correctAnswer": "Right tail only",
+      "explanation": "Larger χ2 values indicate greater discrepancy, so p-values are right-tailed areas.",
+      "sourceTopic": "Chi-Square Goodness-of-Fit: Comparing One Categorical Distribution to a Claim",
+      "id": 63
+    },
+    {
+      "question": "A 95% confidence interval for μ1 − μ2 is (1.2, 4.8). Which conclusion is justified?",
+      "choices": [
+        "There is no significant difference between the means at 5% significance.",
+        "Group 1’s mean exceeds Group 2’s by between 1.2 and 4.8 units, on average.",
+        "Group 2’s mean is larger because 0 is not in the interval.",
+        "We are 95% sure μ1 = μ2 + 3.0."
+      ],
+      "correctAnswer": "Group 1’s mean exceeds Group 2’s by between 1.2 and 4.8 units, on average.",
+      "explanation": "A positive interval for μ1 − μ2 indicates Group 1 > Group 2 with the stated range.",
+      "sourceTopic": "Interpreting Intervals and Tests; Software and Hand Calculations",
+      "id": 64
+    },
+    {
+      "question": "Which display best compares a categorical variable across two groups?",
+      "choices": [
+        "Side-by-side bar chart of conditional proportions",
+        "Boxplot",
+        "Histogram",
+        "Dotplot"
+      ],
+      "correctAnswer": "Side-by-side bar chart of conditional proportions",
+      "explanation": "Bar charts of conditional proportions directly compare category rates across groups.",
+      "sourceTopic": "Comparing Two Proportions: Two-Proportion z Procedures",
+      "id": 65
+    },
+    {
+      "question": "In a matched pairs t test with n paired differences, the test statistic is:",
+      "choices": [
+        "t = (d̄ − μd,0) / (sd / √n)",
+        "t = (x̄1 − x̄2) / sp √(1/n1 + 1/n2)",
+        "z = (p̂1 − p̂2) / SEpooled",
+        "χ2 = Σ (O − E)² / E"
+      ],
+      "correctAnswer": "t = (d̄ − μd,0) / (sd / √n)",
+      "explanation": "Matched pairs reduce to a one-sample t on the differences with df = n − 1.",
+      "sourceTopic": "Comparing Dependent Samples: Matched Pairs t Procedures",
+      "id": 66
+    },
+    {
+      "question": "You compare engagement rates between educational posts and contest posts (two types). Which inferential method is most appropriate?",
+      "choices": [
+        "Two-proportion z test",
+        "Chi-square test of equal proportions across 3+ groups",
+        "Two-sample t test",
+        "Chi-square goodness-of-fit test"
+      ],
+      "correctAnswer": "Two-proportion z test",
+      "explanation": "Two independent groups with a binary outcome call for a two-proportion z procedure.",
+      "sourceTopic": "Comparing Two Proportions: Two-Proportion z Procedures",
+      "id": 67
+    },
+    {
+      "question": "Which condition is commonly required for chi-square tests on contingency tables?",
+      "choices": [
+        "All expected cell counts are at least 5",
+        "All observed cell counts are equal",
+        "Each group is normally distributed",
+        "Sample sizes in all groups are identical"
+      ],
+      "correctAnswer": "All expected cell counts are at least 5",
+      "explanation": "Adequate expected counts support the chi-square approximation; independence of observations is also required.",
+      "sourceTopic": "Chi-Square Test of Equal Proportions (Homogeneity): Comparing 3+ Groups",
+      "id": 68
+    },
+    {
+      "question": "Which research question is most appropriately tested with a chi-square test for independence?",
+      "choices": [
+        "Is beer preference associated with gender?",
+        "Do three departments have different average salaries?",
+        "Is the mean income different between two cities?",
+        "Is demand linearly related to price?"
+      ],
+      "correctAnswer": "Is beer preference associated with gender?",
+      "explanation": "A chi-square test for independence evaluates association between two categorical variables (e.g., beer type and gender).",
+      "sourceTopic": "Association in Categorical Data: Chi-Square Test for Independence",
+      "id": 69
+    },
+    {
+      "question": "What is the correct null hypothesis for a chi-square test for independence?",
+      "choices": [
+        "The two categorical variables are independent.",
+        "At least one group mean differs.",
+        "The population slope equals zero.",
+        "The population proportion equals a specified value."
+      ],
+      "correctAnswer": "The two categorical variables are independent.",
+      "explanation": "The chi-square independence test assesses whether two categorical variables are independent versus associated.",
+      "sourceTopic": "Association in Categorical Data: Chi-Square Test for Independence",
+      "id": 70
+    },
+    {
+      "question": "How is the expected count for a cell in a contingency table computed under independence?",
+      "choices": [
+        "(Row total × Column total) / Grand total",
+        "Row total / Grand total",
+        "Column total / Row total",
+        "(Row total + Column total) / Grand total"
+      ],
+      "correctAnswer": "(Row total × Column total) / Grand total",
+      "explanation": "Under independence, the expected count equals the product of the corresponding row and column totals divided by the grand total.",
+      "sourceTopic": "Association in Categorical Data: Chi-Square Test for Independence",
+      "id": 71
+    },
+    {
+      "question": "A 3×4 contingency table has how many degrees of freedom for the chi-square independence test?",
+      "choices": [
+        "12",
+        "7",
+        "6",
+        "5"
+      ],
+      "correctAnswer": "6",
+      "explanation": "For an r×c table, df = (r−1)(c−1) = (3−1)(4−1) = 6.",
+      "sourceTopic": "Association in Categorical Data: Chi-Square Test for Independence",
+      "id": 72
+    },
+    {
+      "question": "In a chi-square test for independence, a very small p-value indicates:",
+      "choices": [
+        "Strong evidence that the variables are associated.",
+        "Strong evidence all group means are equal.",
+        "Evidence that the slope is zero.",
+        "Evidence that the variables are independent."
+      ],
+      "correctAnswer": "Strong evidence that the variables are associated.",
+      "explanation": "A small p-value leads to rejecting independence, supporting an association between the variables.",
+      "sourceTopic": "Association in Categorical Data: Chi-Square Test for Independence",
+      "id": 73
+    },
+    {
+      "question": "Which best describes a conditional distribution?",
+      "choices": [
+        "The distribution of one variable within a specific level of another variable.",
+        "The overall distribution of both variables combined.",
+        "The difference between observed and expected counts.",
+        "The distribution of test statistics under the null hypothesis."
+      ],
+      "correctAnswer": "The distribution of one variable within a specific level of another variable.",
+      "explanation": "A conditional distribution restricts attention to one row (or column) and expresses proportions within that level of the other variable.",
+      "sourceTopic": "Association in Categorical Data: Chi-Square Test for Independence",
+      "id": 74
+    },
+    {
+      "question": "When is a one-way ANOVA most appropriate?",
+      "choices": [
+        "Comparing average exam scores across three independent class sections.",
+        "Testing the association between smoking status and disease presence.",
+        "Predicting sales from advertising spend.",
+        "Comparing a single sample mean to a known population mean."
+      ],
+      "correctAnswer": "Comparing average exam scores across three independent class sections.",
+      "explanation": "One-way ANOVA compares the means of three or more independent groups defined by a single factor.",
+      "sourceTopic": "Experiments and One-Way ANOVA Fundamentals",
+      "id": 75
+    },
+    {
+      "question": "Conceptually, the ANOVA F statistic is a ratio of:",
+      "choices": [
+        "Between-group variability to within-group variability.",
+        "Within-group variability to total variability.",
+        "Total variability to within-group variability.",
+        "Sample mean to sample standard deviation."
+      ],
+      "correctAnswer": "Between-group variability to within-group variability.",
+      "explanation": "ANOVA assesses whether between-group variation is large relative to within-group (error) variation.",
+      "sourceTopic": "Experiments and One-Way ANOVA Fundamentals",
+      "id": 76
+    },
+    {
+      "question": "Which statement correctly defines the Mean Square Within (MSW) in ANOVA?",
+      "choices": [
+        "MSW is the within-groups sum of squares divided by its degrees of freedom.",
+        "MSW is the between-groups sum of squares divided by its degrees of freedom.",
+        "MSW is the square root of the total sum of squares.",
+        "MSW equals the F statistic multiplied by MSB."
+      ],
+      "correctAnswer": "MSW is the within-groups sum of squares divided by its degrees of freedom.",
+      "explanation": "Mean squares are sums of squares divided by their respective degrees of freedom; MSW estimates error variance.",
+      "sourceTopic": "ANOVA Table, Sums of Squares, and Multiple Comparisons",
+      "id": 77
+    },
+    {
+      "question": "Software output shows F = 5.9 with p = 0.002 for a one-way ANOVA. The correct conclusion is:",
+      "choices": [
+        "Reject H0; not all group means are equal.",
+        "Fail to reject H0; all group means are equal.",
+        "Conclude exactly two group means differ.",
+        "Conclude all group variances are equal."
+      ],
+      "correctAnswer": "Reject H0; not all group means are equal.",
+      "explanation": "A small p-value indicates evidence against equal means; ANOVA does not specify which means differ.",
+      "sourceTopic": "Experiments and One-Way ANOVA Fundamentals",
+      "id": 78
+    },
+    {
+      "question": "Why are multiple comparisons a concern after a significant ANOVA result?",
+      "choices": [
+        "Conducting many pairwise tests inflates the familywise Type I error rate.",
+        "It increases the power of each individual test.",
+        "It reduces the standard error of the mean.",
+        "It guarantees finding all true differences."
+      ],
+      "correctAnswer": "Conducting many pairwise tests inflates the familywise Type I error rate.",
+      "explanation": "Multiple testing raises the chance of false positives unless error rates are controlled.",
+      "sourceTopic": "ANOVA Table, Sums of Squares, and Multiple Comparisons",
+      "id": 79
+    },
+    {
+      "question": "What is the primary purpose of a scatterplot in regression analysis?",
+      "choices": [
+        "To visualize the relationship between two quantitative variables.",
+        "To compare categorical distributions across groups.",
+        "To compute expected counts under independence.",
+        "To display the ANOVA table for multiple groups."
+      ],
+      "correctAnswer": "To visualize the relationship between two quantitative variables.",
+      "explanation": "Scatterplots reveal form, direction, and strength of relationships for quantitative pairs.",
+      "sourceTopic": "Simple Linear Regression: Visualization, Correlation, and the Least Squares Line",
+      "id": 80
+    },
+    {
+      "question": "Which statement correctly distinguishes correlation and causation?",
+      "choices": [
+        "A strong correlation does not by itself imply a causal relationship.",
+        "If r is positive, x must cause y to increase.",
+        "Correlation proves causation when r > 0.7.",
+        "Causation implies a correlation of exactly +1."
+      ],
+      "correctAnswer": "A strong correlation does not by itself imply a causal relationship.",
+      "explanation": "Correlation measures linear association but does not establish cause-and-effect without experimental evidence or strong design.",
+      "sourceTopic": "Simple Linear Regression: Visualization, Correlation, and the Least Squares Line",
+      "id": 81
+    },
+    {
+      "question": "Which property defines the least squares regression line?",
+      "choices": [
+        "It minimizes the sum of squared residuals.",
+        "It passes through every observed data point.",
+        "It minimizes the sum of absolute residuals.",
+        "It maximizes the correlation coefficient."
+      ],
+      "correctAnswer": "It minimizes the sum of squared residuals.",
+      "explanation": "The least squares criterion selects the line with the smallest total squared vertical deviations.",
+      "sourceTopic": "Simple Linear Regression: Visualization, Correlation, and the Least Squares Line",
+      "id": 82
+    },
+    {
+      "question": "In simple linear regression, a residual is defined as:",
+      "choices": [
+        "Observed value minus predicted value.",
+        "Predicted value minus observed value squared.",
+        "The average of all observed responses.",
+        "The slope times the explanatory variable."
+      ],
+      "correctAnswer": "Observed value minus predicted value.",
+      "explanation": "Residuals measure the vertical discrepancy between actual outcomes and model predictions.",
+      "sourceTopic": "Regression Diagnostics and Strength: Residuals, Assumptions, R^2, and Slope Tests",
+      "id": 83
+    },
+    {
+      "question": "How should R^2 = 0.85 be interpreted in context?",
+      "choices": [
+        "Eighty-five percent of the variability in the response is explained by the model.",
+        "Eighty-five percent of individual observations are predicted exactly.",
+        "The correlation equals 0.85.",
+        "The slope is statistically significant at the 15% level."
+      ],
+      "correctAnswer": "Eighty-five percent of the variability in the response is explained by the model.",
+      "explanation": "R^2 quantifies the proportion of response variance accounted for by the regression.",
+      "sourceTopic": "Regression Diagnostics and Strength: Residuals, Assumptions, R^2, and Slope Tests",
+      "id": 84
+    },
+    {
+      "question": "In simple linear regression, which quantities are population parameters rather than sample statistics?",
+      "choices": [
+        "beta0 and beta1",
+        "b0 and b1",
+        "The sample mean of Y and sample mean of X",
+        "The residuals for each observation"
+      ],
+      "correctAnswer": "beta0 and beta1",
+      "explanation": "beta0 and beta1 denote the true intercept and slope for the population; b0 and b1 are their sample estimates.",
+      "sourceTopic": "Simple Linear Regression: Parameters, Statistics, and Why We Estimate",
+      "id": 85
+    },
+    {
+      "question": "What is the primary reason for constructing a confidence interval for the slope in regression?",
+      "choices": [
+        "To produce a single best guess of beta1",
+        "To quantify the sampling variability in b1 and obtain a plausible range for beta1",
+        "To guarantee that the model fits future data",
+        "To optimize the value of R^2"
+      ],
+      "correctAnswer": "To quantify the sampling variability in b1 and obtain a plausible range for beta1",
+      "explanation": "Confidence intervals incorporate sampling variability to provide a range of plausible values for the true slope.",
+      "sourceTopic": "Estimating the Slope: t Confidence Interval for beta1",
+      "id": 86
+    },
+    {
+      "question": "Which statement correctly interprets a 95% confidence interval for the slope from 1.20 to 2.50 in a sales vs. advertising model?",
+      "choices": [
+        "95% of future sales values will lie between 1.20 and 2.50 dollars.",
+        "For each extra advertising dollar, expected sales increase by between $1.20 and $2.50, with 95% confidence.",
+        "There is a 95% chance that b1 is between 1.20 and 2.50.",
+        "Exactly 95% of observations increase by between $1.20 and $2.50 when advertising increases by $1."
+      ],
+      "correctAnswer": "For each extra advertising dollar, expected sales increase by between $1.20 and $2.50, with 95% confidence.",
+      "explanation": "A slope CI describes plausible values for the change in expected response per unit increase in the predictor.",
+      "sourceTopic": "Estimating the Slope: t Confidence Interval for beta1",
+      "id": 87
+    },
+    {
+      "question": "What null and alternative hypotheses are typically used to test for any linear relationship between X and Y?",
+      "choices": [
+        "H0: beta1 = 1 vs. Ha: beta1 ≠ 1",
+        "H0: beta1 = 0 vs. Ha: beta1 ≠ 0",
+        "H0: beta0 = 0 vs. Ha: beta0 ≠ 0",
+        "H0: R^2 = 0 vs. Ha: R^2 ≠ 0"
+      ],
+      "correctAnswer": "H0: beta1 = 0 vs. Ha: beta1 ≠ 0",
+      "explanation": "Testing whether the slope differs from zero assesses the presence of a linear relationship.",
+      "sourceTopic": "Testing for a Significant Linear Relationship: t Test for the Slope",
+      "id": 88
+    },
+    {
+      "question": "Given b1 = 1.80 and SE(b1) = 0.40, what is the t statistic for testing H0: beta1 = 0?",
+      "choices": [
+        "0.40",
+        "1.80",
+        "4.50",
+        "0.22"
+      ],
+      "correctAnswer": "4.50",
+      "explanation": "t = (b1 − 0) / SE(b1) = 1.80 / 0.40 = 4.50.",
+      "sourceTopic": "Testing for a Significant Linear Relationship: t Test for the Slope",
+      "id": 89
+    },
+    {
+      "question": "What does the p-value from the t test for the slope represent?",
+      "choices": [
+        "The probability the alternative hypothesis is true",
+        "The probability of observing a t as extreme as the one computed if H0 is true",
+        "The probability the model will predict future data accurately",
+        "The proportion of variance in Y explained by X"
+      ],
+      "correctAnswer": "The probability of observing a t as extreme as the one computed if H0 is true",
+      "explanation": "The p-value quantifies extremeness of the test statistic under the null hypothesis.",
+      "sourceTopic": "Testing for a Significant Linear Relationship: t Test for the Slope",
+      "id": 90
+    },
+    {
+      "question": "Which conclusion aligns with a 95% confidence interval for beta1 that does not include zero?",
+      "choices": [
+        "Fail to reject H0: beta1 = 0 at alpha = 0.05",
+        "Reject H0: beta1 = 0 at alpha = 0.05 in a two-sided test",
+        "Accept H0: beta1 = 0 and conclude no relationship",
+        "The model has R^2 equal to 1"
+      ],
+      "correctAnswer": "Reject H0: beta1 = 0 at alpha = 0.05 in a two-sided test",
+      "explanation": "A 95% CI excluding zero corresponds to rejecting the two-sided null at alpha = 0.05.",
+      "sourceTopic": "Testing for a Significant Linear Relationship: t Test for the Slope",
+      "id": 91
+    },
+    {
+      "question": "How should the standard error of the slope, SE(b1), be interpreted?",
+      "choices": [
+        "As the average residual size",
+        "As the standard deviation of Y",
+        "As the sampling variability of b1 across repeated samples",
+        "As the strength of the linear relationship"
+      ],
+      "correctAnswer": "As the sampling variability of b1 across repeated samples",
+      "explanation": "SE(b1) reflects how much the estimate b1 would vary over repeated sampling.",
+      "sourceTopic": "Estimating the Slope: t Confidence Interval for beta1",
+      "id": 92
+    },
+    {
+      "question": "Which item is required from software output to construct a t confidence interval for beta1?",
+      "choices": [
+        "Only R^2",
+        "Only the residual standard deviation",
+        "The slope estimate and its standard error",
+        "The sample means of X and Y"
+      ],
+      "correctAnswer": "The slope estimate and its standard error",
+      "explanation": "The CI is b1 ± t* × SE(b1), requiring both b1 and SE(b1).",
+      "sourceTopic": "Interpreting Software Output: Estimates, Uncertainty, and R^2",
+      "id": 93
+    },
+    {
+      "question": "Which statement best describes R^2 in a simple linear regression?",
+      "choices": [
+        "It is the slope of the regression line.",
+        "It is the proportion of variance in the response explained by the model.",
+        "It is the probability that H0 is true.",
+        "It is the standard error of b1."
+      ],
+      "correctAnswer": "It is the proportion of variance in the response explained by the model.",
+      "explanation": "R^2 summarizes explanatory power as a proportion between 0 and 1.",
+      "sourceTopic": "Interpreting Software Output: Estimates, Uncertainty, and R^2",
+      "id": 94
+    },
+    {
+      "question": "When is a one-sided alternative (e.g., Ha: beta1 > 0) appropriate in testing the slope?",
+      "choices": [
+        "When you specifically expect a positive effect based on the research question",
+        "When R^2 is close to 1",
+        "When sample size is very small",
+        "When the intercept is known to be zero"
+      ],
+      "correctAnswer": "When you specifically expect a positive effect based on the research question",
+      "explanation": "One-sided tests are used when the direction of effect is prespecified and justified.",
+      "sourceTopic": "Testing for a Significant Linear Relationship: t Test for the Slope",
+      "id": 95
+    },
+    {
+      "question": "Which of the following is a correct decision rule using the p-value for the slope test?",
+      "choices": [
+        "Reject H0 if p-value ≥ alpha",
+        "Fail to reject H0 if p-value < alpha",
+        "Reject H0 if p-value ≤ alpha",
+        "Reject H0 only if R^2 > 0.50"
+      ],
+      "correctAnswer": "Reject H0 if p-value ≤ alpha",
+      "explanation": "Small p-values (≤ alpha) indicate evidence against the null hypothesis.",
+      "sourceTopic": "Testing for a Significant Linear Relationship: t Test for the Slope",
+      "id": 96
+    },
+    {
+      "question": "What does a negative slope estimate b1 imply in context?",
+      "choices": [
+        "As X increases, the expected value of Y decreases by |b1| per unit of X.",
+        "As X increases, the variability of Y increases.",
+        "There is no linear relationship.",
+        "The intercept must be negative as well."
+      ],
+      "correctAnswer": "As X increases, the expected value of Y decreases by |b1| per unit of X.",
+      "explanation": "A negative slope indicates a negative linear association in expected values.",
+      "sourceTopic": "Simple Linear Regression: Parameters, Statistics, and Why We Estimate",
+      "id": 97
+    },
+    {
+      "question": "Which statement about parameters and statistics is correct?",
+      "choices": [
+        "Parameters are computed from the sample; statistics describe the population.",
+        "Statistics are fixed constants; parameters vary sample to sample.",
+        "Parameters are fixed (but unknown) population values; statistics are sample-based estimates that vary with sampling.",
+        "There is no distinction between parameters and statistics in regression."
+      ],
+      "correctAnswer": "Parameters are fixed (but unknown) population values; statistics are sample-based estimates that vary with sampling.",
+      "explanation": "Parameters are unknown constants; statistics are random variables due to sampling.",
+      "sourceTopic": "Simple Linear Regression: Parameters, Statistics, and Why We Estimate",
+      "id": 98
+    },
+    {
+      "question": "Which task is the t confidence interval for beta1 specifically designed to address?",
+      "choices": [
+        "Predict an individual future Y for a given X",
+        "Estimate the variance of the residuals",
+        "Quantify uncertainty about the true slope of the linear relationship",
+        "Choose the best subset of predictors"
+      ],
+      "correctAnswer": "Quantify uncertainty about the true slope of the linear relationship",
+      "explanation": "The slope CI provides a range of plausible values for beta1.",
+      "sourceTopic": "Estimating the Slope: t Confidence Interval for beta1",
+      "id": 99
+    },
+    {
+      "question": "Which of the following cannot be concluded solely from a statistically significant slope?",
+      "choices": [
+        "There is evidence of a nonzero linear relationship.",
+        "The effect size is practically important.",
+        "The 95% confidence interval for beta1 excludes zero.",
+        "The p-value is less than the chosen alpha."
+      ],
+      "correctAnswer": "The effect size is practically important.",
+      "explanation": "Statistical significance does not guarantee practical significance; effect size and context matter.",
+      "sourceTopic": "Testing for a Significant Linear Relationship: t Test for the Slope",
+      "id": 100
+    }
+  ]
+}

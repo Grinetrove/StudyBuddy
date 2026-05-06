@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+    <div class="page-wrapper">
+
+        <header class="page-header">
+            <h1>Quiz Results</h1>
+        </header>
+
+        <div class="results-summary">
+            <div class="score-fraction">{{ results.score }} / {{ results.total }}</div>
+            <div class="score-percent">{{ results.percentage }}%</div>
+            <div class="score-label">Final Score</div>
+            <div class="results-actions">
+                <a href="{{ url_for('quizSetup') }}" class="btn btn-primary">Try Again</a>
+                <a href="{{ url_for('index') }}" class="btn btn-secondary">Back to Study Guide</a>
+            </div>
+        </div>
+
+        <h2 class="results-review-heading">Question Review</h2>
+
+        {% for detail in results.details %}
+        <div class="result-card {{ 'correct' if detail.isCorrect else 'incorrect' }}">
+            <p class="result-status-tag">{% if detail.isCorrect %}Correct{% else %}Incorrect{% endif %}</p>
+            <p class="result-question">{{ loop.index }}. {{ detail.question }}</p>
+
+            <div class="result-answer-row">
+                <span class="result-label">Your answer:</span>
+                {% if not detail.userAnswer %}
+                    <span class="answer-skipped">No answer given</span>
+                {% elif detail.isCorrect %}
+                    <span class="answer-correct">{{ detail.userAnswer }}</span>
+                {% else %}
+                    <span class="answer-wrong">{{ detail.userAnswer }}</span>
+                {% endif %}
+            </div>
+
+            {% if not detail.isCorrect %}
+            <div class="result-answer-row">
+                <span class="result-label">Correct answer:</span>
+                <span class="answer-correct">{{ detail.correctAnswer }}</span>
+            </div>
+            {% endif %}
+
+            {% if detail.explanation %}
+            <p class="result-explanation"><strong>Explanation:</strong> {{ detail.explanation }}</p>
+            {% endif %}
+
+            {% if detail.sourceTopic %}
+            <p class="result-source-topic">Topic: {{ detail.sourceTopic }}</p>
+            {% endif %}
+        </div>
+        {% endfor %}
+
+        <div class="results-actions" style="padding: 24px 0 8px;">
+            <a href="{{ url_for('quizSetup') }}" class="btn btn-primary">Try Again</a>
+            <a href="{{ url_for('index') }}" class="btn btn-secondary">Back to Study Guide</a>
+        </div>
+
+    </div>
+</body>
+</html>

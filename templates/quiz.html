@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+    <div class="page-wrapper">
+
+        <header class="page-header">
+            <a href="{{ url_for('quizSetup') }}" class="back-link">← Back to Quiz Setup</a>
+            <h1>Quiz</h1>
+            <p class="quiz-meta">{{ questions | length }} question{% if questions | length != 1 %}s{% endif %}</p>
+        </header>
+
+        <form action="{{ url_for('quizSubmit') }}" method="POST" id="quizForm">
+            {% for q in questions %}
+            {% set qIdx = loop.index0 %}
+            <div class="question-card">
+                <p class="question-number">Question {{ loop.index }} of {{ questions | length }}</p>
+                <p class="question-text">{{ q.question }}</p>
+                <div class="choices">
+                    {% for choice in q.choices %}
+                    <label class="choice-label">
+                        <input
+                            type="radio"
+                            name="q_{{ qIdx }}"
+                            value="{{ choice }}"
+                            {% if loop.first %}required{% endif %}
+                        />
+                        <span class="choice-text">{{ choice }}</span>
+                    </label>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endfor %}
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Submit Quiz</button>
+            </div>
+        </form>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Setup</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+    <div class="page-wrapper page-narrow">
+
+        <header class="page-header">
+            <a href="{{ url_for('index') }}" class="back-link">← Back to Study Guide</a>
+            <h1>Quiz Setup</h1>
+        </header>
+
+        {% if error %}
+        <div class="error-box">
+            <p>{{ error }}</p>
+        </div>
+
+        {% elif questionCount == 0 %}
+        <div class="error-box">
+            <p>No quiz questions are available. Run <code>python create.py</code> to generate them.</p>
+        </div>
+
+        {% else %}
+        <div class="setup-card">
+            <p class="available-count"><strong>{{ questionCount }}</strong> question{% if questionCount != 1 %}s{% endif %} available.</p>
+
+            <form action="{{ url_for('quizStart') }}" method="POST" class="setup-form">
+                <label for="numQuestions" class="form-label">How many questions would you like?</label>
+                <input
+                    type="number"
+                    id="numQuestions"
+                    name="numQuestions"
+                    value="{{ [10, questionCount] | min }}"
+                    min="1"
+                    max="{{ questionCount }}"
+                    class="form-input"
+                    required
+                />
+                <p class="form-hint">Enter a number between 1 and {{ questionCount }}.</p>
+                <div>
+                    <button type="submit" class="btn btn-primary">Start Quiz</button>
+                </div>
+            </form>
+        </div>
+        {% endif %}
+
+    </div>
+</body>
+</html>
